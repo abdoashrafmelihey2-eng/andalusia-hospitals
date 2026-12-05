@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102c45">
+<title>مستشفيات الأندلسية | تجربة حجز أسهل</title>
+<meta name="description" content="احجز موعدك في مستشفيات الأندلسية بسهولة، اختر الفرع والتخصص والطبيب والموعد المناسب.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script src="./config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#102c45;--navy2:#173f5b;--blue:#176d86;--teal:#28a59e;--mint:#e9f7f4;--gold:#c6a66e;--ink:#1b3548;--muted:#708391;--line:#e5edf1;--soft:#f5f8fa;--white:#fff;--shadow:0 18px 55px rgba(14,43,65,.10);--danger:#c95454;--green:#188b71}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Cairo,system-ui,sans-serif;color:var(--ink);background:#fff}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.container{width:min(1180px,calc(100% - 42px));margin:auto}.topline{background:#0a2238;color:#d9e7ed;font-size:11px;padding:8px 0}.topline .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.topline span{display:flex;align-items:center;gap:8px}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;min-width:max-content}.brandmark{width:44px;height:44px;border-radius:15px;background:linear-gradient(145deg,#2aa79f,#145775);display:grid;place-items:center;color:white;font-size:24px;box-shadow:0 7px 18px #176d8630}.brandname{font-weight:900;color:var(--navy);font-size:17px;line-height:1.25}.brandname small{display:block;font-size:9px;color:#8496a1;letter-spacing:.8px;font-weight:600}.navlinks{display:flex;align-items:center;gap:25px;color:#5b7180;font-size:12px}.navlinks a:hover{color:var(--teal)}.navactions{display:flex;gap:9px;align-items:center}.btn{border:0;border-radius:12px;padding:12px 18px;font-size:12px;font-weight:900;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.25s}.btn-primary{color:#fff;background:linear-gradient(135deg,#168d91,#155775);box-shadow:0 9px 22px #176d8628}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 13px 25px #176d8640}.btn-light{background:#fff;color:var(--navy);border:1px solid var(--line)}.btn-light:hover{border-color:var(--teal);color:var(--teal)}.btn-ghost{background:#ffffff12;color:#fff;border:1px solid #ffffff4a}.btn-danger{background:#fff0f0;color:var(--danger)}.btn-small{padding:8px 12px;font-size:10px;border-radius:9px}.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(112deg,#0d2942 0%,#134d68 58%,#1b7881 100%)}.hero:before{content:"";position:absolute;width:650px;height:650px;left:-170px;top:-340px;border:1px solid #ffffff18;border-radius:50%;box-shadow:0 0 0 55px #ffffff09,0 0 0 110px #ffffff06}.hero:after{content:"";position:absolute;width:350px;height:350px;right:38%;bottom:-270px;border:1px solid #ffffff18;border-radius:50%;box-shadow:0 0 0 35px #ffffff07}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center;min-height:560px;padding:55px 0}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#bde8e2;font-size:11px;font-weight:800}.eyebrow:before{content:"";width:27px;height:1px;background:var(--gold)}h1{font-size:clamp(36px,4.5vw,59px);line-height:1.42;margin:17px 0 15px;font-weight:900;letter-spacing:-1.2px}.hero-copy p{max-width:550px;color:#c8dce4;font-size:14px;line-height:2.1;margin:0 0 25px}.hero-buttons{display:flex;gap:11px;flex-wrap:wrap}.hero .btn-primary{background:#fff;color:var(--navy);box-shadow:none}.hero-media{height:415px;position:relative}.hero-image{position:absolute;inset:8px 8px 8px 32px;border-radius:34px 105px 34px 34px;overflow:hidden;border:1px solid #ffffff55;box-shadow:0 26px 65px #061a2b55;background:linear-gradient(140deg,#d8e7e8,#85aab3)}.hero-image img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82)}.hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b2b4280,transparent 62%)}.hero-tag{position:absolute;top:34px;left:-5px;padding:12px 16px;background:#fff;color:var(--navy);border-radius:13px;font-size:10px;font-weight:900;box-shadow:var(--shadow)}.floating{position:absolute;bottom:25px;right:-14px;background:#fff;color:var(--ink);display:flex;align-items:center;gap:12px;padding:14px 17px;border-radius:16px;box-shadow:var(--shadow);animation:float 4s ease-in-out infinite}.float-icon{width:41px;height:41px;border-radius:12px;background:var(--mint);color:var(--teal);display:grid;place-items:center;font-size:20px}.floating b{font-size:12px;display:block}.floating small{font-size:9px;color:var(--muted)}@keyframes float{50%{transform:translateY(-8px)}}.trust{border-bottom:1px solid var(--line);background:#fff}.trustgrid{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0;gap:15px}.trustitem{display:flex;gap:11px;align-items:center;justify-content:center;border-left:1px solid var(--line)}.trustitem:last-child{border:0}.trusticon{width:39px;height:39px;border-radius:12px;background:#edf7f7;display:grid;place-items:center;color:var(--blue);font-size:18px}.trustitem b{font-size:12px;display:block}.trustitem small{color:var(--muted);font-size:9px}.section{padding:82px 0}.section.soft{background:var(--soft)}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.kicker{font-size:10px;letter-spacing:1.1px;color:var(--teal);font-weight:900}.section-head h2{font-size:29px;color:var(--navy);font-weight:900;margin:8px 0}.section-head p{font-size:12px;color:var(--muted);line-height:2;margin:0}.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.aboutphoto{height:405px;border-radius:25px;overflow:hidden;position:relative;background:#d7e7e9}.aboutphoto img{width:100%;height:100%;object-fit:cover}.aboutcopy h2{font-size:31px;line-height:1.5;color:var(--navy);margin:8px 0 13px}.aboutcopy p{font-size:12px;line-height:2.2;color:var(--muted)}.tick{display:flex;gap:10px;align-items:center;margin:11px 0;font-weight:700;font-size:12px}.tick i{font-style:normal;width:21px;height:21px;border-radius:50%;background:var(--mint);color:var(--green);display:grid;place-items:center}.specialty-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.specialty{border:1px solid var(--line);background:#fff;border-radius:17px;padding:20px 18px;text-align:right;transition:.25s;cursor:pointer}.specialty:hover{transform:translateY(-5px);border-color:#a8d8d5;box-shadow:var(--shadow)}.specialty.active{border-color:var(--teal);background:#f2fbfa}.specicon{width:45px;height:45px;border-radius:14px;background:#edf7f7;color:var(--blue);display:grid;place-items:center;font-size:22px;margin-bottom:13px}.specialty h3{font-size:13px;color:var(--navy);margin:0 0 5px}.specialty p{font-size:10px;color:var(--muted);margin:0 0 12px}.specialty span{font-size:10px;color:var(--teal);font-weight:900}.featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{background:white;border:1px solid var(--line);border-radius:17px;padding:22px}.feature h3{font-size:13px;margin:0 0 7px}.feature p{font-size:11px;color:var(--muted);line-height:2;margin:0}.feature .specicon{margin-bottom:15px}.stepsrow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.how{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;position:relative}.how strong{font-size:11px;color:var(--navy);display:block;margin:8px 0 4px}.how p{font-size:10px;color:var(--muted);line-height:1.9;margin:0}.how .number{font-size:26px;font-weight:900;color:#c7e4e2}.cta{border-radius:24px;background:linear-gradient(110deg,#102f4b,#176c7e);color:white;padding:35px 40px;display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{font-size:23px;margin:0 0 6px}.cta p{font-size:11px;color:#cde0e6;margin:0}.cta .btn{background:white;color:var(--navy);white-space:nowrap}.footer{background:#0a243a;color:#d6e4e9;padding:50px 0 20px}.footergrid{display:grid;grid-template-columns:1.45fr 1fr 1fr 1fr;gap:28px}.footer h4{font-size:12px;color:#fff;margin:0 0 13px}.footer p,.footer a{font-size:10px;line-height:2.3;color:#9eb5c0}.footerbottom{border-top:1px solid #ffffff1b;margin-top:30px;padding-top:16px;display:flex;justify-content:space-between;gap:10px;color:#819aa7;font-size:9px;flex-wrap:wrap}
+.overlay{position:fixed;inset:0;background:#071d2bd9;z-index:50;display:none;align-items:center;justify-content:center;padding:18px;backdrop-filter:blur(3px)}.overlay.show{display:flex;animation:fade .2s}.modal{width:min(980px,100%);max-height:94vh;overflow:auto;background:#fff;border-radius:23px;box-shadow:0 35px 100px #0005;animation:rise .3s}.bookingmodal{display:grid;grid-template-columns:260px 1fr}.bookside{background:linear-gradient(155deg,#102d48,#176b7b);color:#fff;padding:28px 23px;position:relative;overflow:hidden}.bookside:after{content:"";position:absolute;width:250px;height:250px;border-radius:50%;border:1px solid #ffffff22;bottom:-130px;right:-100px;box-shadow:0 0 0 36px #ffffff08,0 0 0 72px #ffffff05}.sidelogo{font-weight:900;font-size:12px;margin-bottom:44px;position:relative;z-index:1}.sidelogo small{display:block;font-weight:500;color:#b9d7df;font-size:9px}.bookside h2{font-size:22px;line-height:1.5;margin:0 0 10px}.bookside>p{font-size:10px;color:#c4dce3;line-height:2}.steps{margin-top:35px;position:relative;z-index:1}.step{display:flex;gap:10px;align-items:center;color:#a9c2cc;font-size:10px;margin:18px 0}.stepnum{width:27px;height:27px;border:1px solid #ffffff55;border-radius:50%;display:grid;place-items:center;font-weight:900}.step.active{color:white;font-weight:900}.step.active .stepnum{background:#fff;color:var(--navy);border-color:#fff}.step.done .stepnum{background:#2ab29a;color:#fff;border-color:#2ab29a}.bookcontent{padding:28px 32px;position:relative}.xclose{position:absolute;top:17px;left:19px;width:32px;height:32px;border:0;border-radius:50%;background:#f0f4f6;color:#536c7b;font-size:19px}.counter{font-size:10px;color:var(--teal);font-weight:900}.progress{height:4px;background:#edf1f3;border-radius:8px;margin:13px 0 24px;overflow:hidden}.progress span{height:100%;display:block;background:linear-gradient(90deg,#26aaa0,#176b87);transition:.3s;width:20%}.bookcontent h2{font-size:21px;color:var(--navy);margin:0 0 5px}.sub{font-size:10px;color:var(--muted);margin:0 0 18px}.field{margin:12px 0}.field label{font-size:10px;font-weight:900;display:block;margin-bottom:6px;color:#435a69}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #dce6ea;border-radius:10px;outline:none;color:var(--ink);font-size:11px;background:#fff}.field input:focus,.field select:focus{border-color:#30a69c;box-shadow:0 0 0 3px #30a69c15}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hint{color:#8999a2;font-size:9px;line-height:1.8}.choicegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.choice{border:1px solid #e0e8ec;border-radius:12px;padding:12px 8px;text-align:center;background:#fff;cursor:pointer;transition:.2s}.choice:hover,.choice.selected{border-color:var(--teal);background:#f0faf8}.choice .emoji{display:block;font-size:21px;margin-bottom:5px}.choice b{display:block;font-size:10px}.choice small{font-size:8px;color:var(--muted)}.doctorlist{display:grid;gap:9px;max-height:310px;overflow:auto}.doctoritem{display:flex;align-items:center;gap:11px;border:1px solid #e0e8ec;border-radius:13px;padding:11px;cursor:pointer;transition:.2s}.doctoritem:hover,.doctoritem.selected{border-color:var(--teal);background:#f2fbfa}.avatar{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(140deg,#e0f0f0,#b6d5d8);color:#2b7280;font-size:19px}.doctoritem b{font-size:11px;display:block}.doctoritem small{font-size:9px;color:var(--muted)}.doctoritem .rate{margin-right:auto;color:#b58e4b;font-size:9px}.calhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.calhead b{font-size:11px}.calhead button{border:0;background:#eff5f6;color:var(--navy);border-radius:8px;padding:5px 10px}.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.day{border:1px solid #e4eaed;border-radius:9px;background:white;padding:7px 1px;text-align:center}.day small{display:block;font-size:8px;color:var(--muted)}.day b{font-size:11px}.day.selected{background:#eaf8f5;border-color:#2aa69b;color:#167d77}.day:disabled{opacity:.3}.times{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:13px}.time{border:1px solid #e2e9ec;background:#fff;border-radius:8px;padding:8px 2px;font-size:9px}.time.selected{background:#eaf8f5;border-color:#2aa69b;color:#137b75;font-weight:900}.time:disabled{opacity:.35;text-decoration:line-through}.summary{background:#f5f8fa;border:1px solid #e7edf0;border-radius:13px;padding:15px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.sumitem small{display:block;color:var(--muted);font-size:8px}.sumitem b{font-size:10px}.actions{display:flex;justify-content:space-between;gap:10px;margin-top:22px;padding-top:15px;border-top:1px solid #edf1f3}.actions .btn{min-width:112px}.success{text-align:center;padding:15px 0}.successicon{width:70px;height:70px;border-radius:50%;display:grid;place-items:center;background:#e4f7f1;color:#138e75;font-size:35px;margin:0 auto 15px;animation:pop .45s}.success p{font-size:10px;line-height:2;color:var(--muted)}.code{display:inline-block;background:#f1f6f8;border:1px dashed #9abac2;border-radius:9px;padding:9px 17px;font-weight:900;letter-spacing:1px;color:var(--navy);margin:7px}
+.adminmodal{width:min(1120px,100%);height:min(760px,94vh);display:grid;grid-template-columns:225px 1fr;overflow:hidden}.adminside{background:#102c45;color:#fff;padding:24px 16px;display:flex;flex-direction:column}.adminbrand{font-size:13px;font-weight:900;padding:0 8px 24px;border-bottom:1px solid #ffffff1b}.adminbrand small{display:block;font-size:9px;font-weight:500;color:#a9c1ca}.adminnav{margin-top:20px;display:grid;gap:6px}.adminnav button{border:0;background:transparent;color:#b5c9d1;text-align:right;border-radius:9px;padding:11px 12px;font-size:10px;font-weight:700}.adminnav button.active,.adminnav button:hover{background:#ffffff15;color:white}.adminfoot{margin-top:auto;font-size:9px;color:#8ca8b4;line-height:1.8}.adminmain{background:#f5f8fa;overflow:auto;padding:24px 26px}.admintop{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.admintop h2{font-size:20px;color:var(--navy);margin:0}.admintop p{font-size:9px;color:var(--muted);margin:3px 0}.admincontent{min-height:400px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-bottom:17px}.stat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px}.stat small{font-size:9px;color:var(--muted);display:block}.stat b{font-size:23px;color:var(--navy)}.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px;margin-bottom:14px}.panelhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}.panelhead h3{font-size:12px;margin:0;color:var(--navy)}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:600px}th,td{padding:10px 9px;text-align:right;border-bottom:1px solid #edf1f3;font-size:9px;white-space:nowrap}th{color:#768a96;font-weight:800;background:#fafcfd}td{color:#345062}.status{display:inline-block;padding:4px 8px;border-radius:20px;background:#eaf7f2;color:#19876e;font-size:8px;font-weight:900}.status.pending{background:#fff5e6;color:#b37c2b}.status.cancel{background:#fff0f0;color:#bd4c4c}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.adminfield label{display:block;font-size:9px;color:#5f7582;font-weight:900;margin-bottom:5px}.adminfield input,.adminfield select{width:100%;border:1px solid #dfe8ec;border-radius:8px;padding:10px;font-size:10px;outline:none;background:white}.adminfield input:focus,.adminfield select:focus{border-color:var(--teal)}.dayschecks{display:flex;gap:7px;flex-wrap:wrap;margin-top:7px}.dayschecks label{font-size:9px;background:#f1f6f7;padding:6px 9px;border-radius:8px}.dayschecks input{accent-color:var(--teal)}.empty{text-align:center;padding:32px;color:var(--muted);font-size:11px}.toast{position:fixed;z-index:100;bottom:22px;right:50%;transform:translate(50%,20px);background:#102c45;color:#fff;padding:11px 18px;border-radius:11px;font-size:10px;opacity:0;pointer-events:none;transition:.25s;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(50%,0)}.manage-result{margin-top:13px}.faq{max-width:820px;margin:auto}.faq details{background:white;border:1px solid var(--line);border-radius:12px;padding:13px 16px;margin:8px 0}.faq summary{font-size:11px;font-weight:900;cursor:pointer;color:var(--navy)}.faq details p{font-size:10px;color:var(--muted);line-height:2;margin-bottom:0}
+@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes rise{from{opacity:.3;transform:translateY(18px) scale(.99)}to{opacity:1;transform:none}}@keyframes pop{0%{transform:scale(.5)}75%{transform:scale(1.12)}100%{transform:scale(1)}}
+@media(max-width:900px){.navlinks{display:none}.hero-grid{gap:24px}.specialty-grid{grid-template-columns:repeat(2,1fr)}.aboutgrid{gap:25px}.footergrid{grid-template-columns:1fr 1fr}.bookingmodal{grid-template-columns:210px 1fr}.bookside{padding:24px 17px}.adminmodal{grid-template-columns:180px 1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.container{width:calc(100% - 28px)}.topline .inner{justify-content:center}.topline span:nth-child(2){display:none}.nav{height:70px}.brandname{font-size:14px}.navactions .btn-light{display:none}.navactions .btn{padding:10px 12px;font-size:10px}.hero-grid{grid-template-columns:1fr;padding:30px 0 42px}.hero-media{height:265px;grid-row:1}.hero-image{inset:0 6% 0 7%;border-radius:25px 75px 25px 25px}.hero-tag{left:3%;top:17px}.floating{right:1%;bottom:9px}.hero h1{font-size:34px;margin:12px 0}.hero-copy p{font-size:12px}.trustgrid{grid-template-columns:1fr 1fr}.trustitem{justify-content:flex-start;border:0}.section{padding:58px 0}.section-head h2{font-size:24px}.aboutgrid{grid-template-columns:1fr}.aboutphoto{height:260px;grid-row:1}.aboutcopy h2{font-size:25px}.specialty-grid{gap:8px}.specialty{padding:15px 12px}.featuregrid{grid-template-columns:1fr}.stepsrow{grid-template-columns:1fr 1fr}.cta{padding:25px;display:block}.cta h2{font-size:19px}.cta .btn{margin-top:16px}.footergrid{grid-template-columns:1fr 1fr;gap:18px}.bookingmodal{display:block;max-height:95vh}.bookside{padding:13px 17px}.sidelogo{margin:0}.bookside h2,.bookside>p{display:none}.steps{display:flex;gap:4px;margin:11px 0 0}.step{display:block;flex:1;text-align:center;margin:0;font-size:8px}.stepnum{margin:0 auto 4px}.bookcontent{padding:20px 16px}.choicegrid{grid-template-columns:repeat(2,1fr)}.times{grid-template-columns:repeat(3,1fr)}.twocol{grid-template-columns:1fr}.adminmodal{display:block;height:95vh;overflow:auto}.adminside{padding:12px;position:sticky;top:0;z-index:2}.adminbrand{padding:0 8px 9px}.adminnav{display:flex;overflow:auto;margin-top:8px}.adminnav button{white-space:nowrap;padding:8px 10px}.adminfoot{display:none}.adminmain{padding:17px 12px}.formgrid{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:19px}.admintop h2{font-size:17px}}
+
+/* Andalusia Signature redesign — calm, tonal palette with tactile 3D depth */
+:root{--navy:#173d3b;--navy2:#245b55;--blue:#397d75;--teal:#6caaa0;--mint:#e8f2ed;--gold:#c5ad82;--ink:#294642;--muted:#788d86;--line:#e2ebe5;--soft:#f4f8f4;--white:#fff;--shadow:0 22px 60px rgba(31,76,66,.11);--green:#478a72}
+body{background:#fbfcf9;color:var(--ink);background-image:radial-gradient(ellipse at 8% 8%,rgba(206,229,216,.23),transparent 32%),radial-gradient(ellipse at 95% 42%,rgba(224,237,229,.26),transparent 28%)}
+.topline{background:#173d3b;color:#dcebe3}.nav{height:88px}.brandmark{background:linear-gradient(145deg,#a8cfc0,#39786c 65%,#24574f);border:1px solid #ffffff90;box-shadow:inset 3px 3px 7px #ffffff80,inset -4px -5px 9px #1c554b66,0 10px 22px #275d5030;border-radius:16px;transform:rotate(-3deg)}
+.brandname{color:#204a43}.brandname small{color:#8a9e95}.navlinks{color:#617a70}.btn{border-radius:14px;letter-spacing:.05px}.btn-primary{background:linear-gradient(135deg,#78b7a4,#3c8174 58%,#2e6b61);box-shadow:inset 0 1px 0 #ffffffa8,0 10px 24px #3f817333;color:#fff}.btn-primary:hover{filter:saturate(1.08);transform:translateY(-3px);box-shadow:inset 0 1px 0 #ffffffa8,0 16px 28px #3f817344}.btn-light{background:linear-gradient(145deg,#fff,#f3f7f2);border:1px solid #e3ebe4;box-shadow:0 5px 14px #2b5b4810}
+.hero{background:linear-gradient(112deg,#edf5ef 0%,#e5f0e9 48%,#d9eae1 100%);color:#20483f;isolation:isolate}.hero:before{width:600px;height:600px;left:-190px;top:-330px;border:1px solid #6c9e8b30;box-shadow:0 0 0 55px #78a99412,0 0 0 110px #78a9940b}.hero:after{border-color:#6c9e8b30;box-shadow:0 0 0 35px #78a99412}.hero-grid{min-height:590px;gap:52px;padding:62px 0}.eyebrow{color:#4c8977}.eyebrow:before{background:#b89c6d;width:34px;height:2px}.hero h1{color:#20483f;line-height:1.48;text-shadow:0 2px 0 #fff8}.hero-copy p{color:#668078;max-width:510px}.hero .btn-primary{background:linear-gradient(145deg,#fff,#f4f8f3);color:#285b50;box-shadow:0 12px 28px #315f4d18,inset 0 1px 0 #fff}.hero .btn-ghost{color:#39786b;border-color:#9bbcaf;background:#ffffff55}.hero .btn-ghost:hover{background:#fff}.hero-media{height:440px;perspective:1100px}.hero-image{inset:6px 4px 8px 24px;border-radius:38px 100px 38px 38px;border:7px solid #ffffffc9;box-shadow:0 35px 75px #315f4d30,0 8px 18px #315f4d18;transform:rotateY(-5deg) rotateX(2deg);transition:transform .7s cubic-bezier(.2,.8,.2,1)}.hero-media:hover .hero-image{transform:rotateY(0) rotateX(0) translateY(-5px)}.hero-image img{filter:saturate(.9) contrast(1.02);transform:scale(1.015)}.hero-image:after{background:linear-gradient(0deg,#183f3a8c,transparent 58%),linear-gradient(120deg,#d7eee322,transparent 50%)}.hero-tag{top:28px;left:-18px;display:flex;align-items:center;gap:11px;padding:13px 18px;background:linear-gradient(145deg,#fff,#edf5ef);color:#28584e;border:1px solid #ffffff;box-shadow:0 14px 32px #244d4028, inset 0 1px 0 #fff;border-radius:16px}.hero-tag-mark{width:35px;height:35px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(145deg,#a9d3c2,#4d927e);color:white;font-size:20px;box-shadow:inset 2px 2px 4px #ffffff70,inset -3px -3px 5px #275f5144,0 5px 12px #3e816b30}.hero-tag span:last-child{font-size:11px}.hero-tag small{display:block;color:#82978d;font-size:8px;font-weight:600;margin-top:2px}.floating{right:-24px;bottom:24px;border:1px solid #ffffff;background:linear-gradient(145deg,#fff,#f1f7f1);box-shadow:0 20px 40px #244d4028,inset 0 1px 0 white;border-radius:18px}.float-icon{background:linear-gradient(145deg,#dff0e6,#b7d8c7);color:#438371;box-shadow:inset 2px 2px 5px #fff,inset -2px -3px 5px #78a99455}
+.trust{background:#fbfcf9;border-color:#e6eee7}.trustgrid{padding:25px 0}.trusticon,.specicon{background:linear-gradient(145deg,#eff7f0,#dcece1);color:#4b8976;box-shadow:inset 2px 2px 5px #fff,inset -3px -3px 7px #bad4c455,0 5px 12px #3b745310;border:1px solid #fff}.trustitem b{color:#31584e}.section{padding:88px 0}.section.soft{background:linear-gradient(180deg,#f1f7f1,#f7faf6)}.section-head h2,.aboutcopy h2{color:#214b42}.kicker{color:#649b83}.aboutphoto{border:8px solid #fff;border-radius:34px 70px 34px 34px;box-shadow:0 25px 60px #315f4d20;transform:perspective(900px) rotateY(3deg);background:#dcebe1}.aboutphoto img{filter:saturate(.86)}.tick i{background:linear-gradient(145deg,#e2f1e6,#c8e2d1);box-shadow:inset 1px 1px 3px white;color:#43846e}.specialty{border:1px solid #e3ece4;border-radius:21px;background:linear-gradient(145deg,#fff,#f8fbf7);box-shadow:0 8px 22px #345e4b08,inset 0 1px 0 white;transform:translateZ(0)}.specialty:hover{transform:translateY(-7px) scale(1.012);border-color:#a9cdb9;box-shadow:0 22px 38px #345e4b16,inset 0 1px 0 white}.specialty.active{background:linear-gradient(145deg,#f4faf4,#e9f4eb);border-color:#8dbba3}.specialty h3{color:#285247}.specialty span{color:#57947d}.feature{border:1px solid #e3ece4;border-radius:21px;background:linear-gradient(145deg,#fff,#f7faf6);box-shadow:0 10px 28px #345e4b09,inset 0 1px 0 #fff;transition:transform .35s,box-shadow .35s}.feature:hover{transform:translateY(-6px);box-shadow:0 20px 38px #345e4b16}.feature h3{color:#2c554a}.how{border:1px solid #e2ebe3;border-radius:19px;background:linear-gradient(145deg,#fff,#f6faf5);box-shadow:0 8px 20px #345e4b08}.how .number{color:#a8cdb8}.cta{background:linear-gradient(115deg,#214d43,#397969 60%,#6b9e83);box-shadow:0 22px 50px #315f4d24;border:1px solid #ffffff40}.footer{background:linear-gradient(120deg,#173d3b,#214e45);color:#e1eee6}.footer a:hover{color:#fff}.overlay{background:#173d3bd9}.modal{border-radius:28px;box-shadow:0 40px 110px #0b2c2255}.bookside{background:linear-gradient(155deg,#214d43,#397b6b 70%,#6a9f83)}.step.active .stepnum{color:#28584e}.step.done .stepnum{background:#79b69a;border-color:#79b69a}.adminside{background:linear-gradient(155deg,#214d43,#397b6b)}
+/* subtle dimensional ornaments */
+.hero-media:before{content:"";position:absolute;width:112px;height:112px;right:-17px;top:-25px;border-radius:34px;background:linear-gradient(145deg,#c7e3d2,#77ad94);transform:rotate(18deg);box-shadow:inset 8px 8px 16px #ffffff88,inset -9px -10px 18px #417b634d,0 20px 35px #315f4d20;z-index:-1;animation:float 6s ease-in-out infinite}.hero-media:after{content:"✚";position:absolute;left:4px;bottom:38px;width:62px;height:62px;border-radius:21px;display:grid;place-items:center;color:#fff;font-size:27px;background:linear-gradient(145deg,#a9d3c2,#4c8e7b);border:1px solid #ffffffaa;box-shadow:inset 3px 3px 7px #ffffff88,inset -5px -5px 9px #285d504d,0 17px 28px #315f4d35;animation:float 5s ease-in-out infinite reverse}.section-head p,.aboutcopy p{color:#788d84}
+@media(max-width:620px){.hero-grid{padding:30px 0 42px}.hero-media{height:270px}.hero-image{inset:0 6% 0 7%;border-radius:25px 72px 25px 25px}.hero-media:before{width:68px;height:68px;right:2px;top:-10px;border-radius:23px}.hero-media:after{width:43px;height:43px;left:0;bottom:25px;border-radius:14px;font-size:19px}.hero-tag{left:2%;top:12px;padding:9px 12px}.floating{right:0;bottom:5px}.aboutphoto{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+/* Signature patient experience refresh */
+:root{--ink:#183e38;--muted:#637e75;--line:#d4e6dd;--soft:#edf5f0;--mint:#e0f1e9;--teal:#198d7d;--green:#2f8a69;--navy:#17483f;--navy2:#28695a}
+body{background:#f1f6f2;color:var(--ink);font-size:15px}
+.topline{background:#173f39;font-size:13px}
+.nav{min-height:88px}
+.navlinks{font-size:14px}
+.btn{font-size:14px;padding:13px 20px;border-radius:14px;min-height:46px}
+.btn-admin-entry{background:#e1efe7;color:#1d5d4c;border:1px solid #b8d7c8}
+.btn-admin-entry:hover{background:#d0e7da;transform:translateY(-2px)}
+.hero{background:linear-gradient(118deg,#163f3a 0%,#286b5b 58%,#79a98a 100%)}
+.hero-copy p{font-size:16px}
+.eyebrow,.kicker{font-size:13px}
+.section{padding:92px 0}
+.section.soft{background:linear-gradient(135deg,#eaf3ed,#f6f8f3)}
+.section-head h2{font-size:34px}
+.section-head p,.aboutcopy p{font-size:15px}
+.aboutcopy h2{font-size:35px}
+.specialty h3,.feature h3{font-size:16px}
+.specialty p,.feature p{font-size:13px}
+.feature{background:linear-gradient(145deg,#fff,#f0f7f2);border-color:#d9e9df}
+.specialty{background:linear-gradient(145deg,#fff,#f2f7f3);border-color:#d5e5db}
+.specialty.active,.specialty:hover{background:#e3f3eb;border-color:#65b39a}
+.how strong{font-size:14px}.how p{font-size:13px}
+.footer{background:linear-gradient(120deg,#163e38,#245c4e)}
+.overlay{background:rgba(13,42,35,.76);backdrop-filter:blur(3px)}
+.modal{background:#f5f8f4;border:1px solid #d6e7dd;box-shadow:0 28px 70px rgba(13,52,42,.28)}
+.bookingmodal{width:min(1080px,100%);max-height:92dvh;overflow:hidden;grid-template-columns:290px minmax(0,1fr)}
+.bookside{background:linear-gradient(155deg,#17483f 0%,#2d7662 62%,#78a88a 100%);padding:34px 28px}
+.bookside h2{font-size:26px}
+.bookside>p{font-size:13px}
+.step{font-size:13px;margin:20px 0}
+.stepnum{width:32px;height:32px}
+.bookcontent{padding:32px 38px;background:linear-gradient(145deg,#f9fbf8,#eaf3ed);overflow-y:auto;max-height:92dvh}
+.bookcontent h2{font-size:29px;color:#17483f;margin:7px 0 8px}
+.bookcontent .sub{font-size:15px;color:#627b70;line-height:1.9}
+.bookcontent .field label{font-size:14px;color:#285b4e}
+.bookcontent input,.bookcontent select,.bookcontent textarea{font-size:16px;min-height:54px;padding:13px 16px;background:#e4f0e8;border:1px solid #c4ddce;border-radius:14px;color:#17483f}
+.bookcontent input:focus,.bookcontent select:focus{outline:3px solid #6db79b55;border-color:#359779;background:#f7fbf7}
+.bookcontent .hint{background:#e1efe7;border:1px solid #c8e0d1;border-radius:13px;padding:13px 15px;color:#466d5d;font-size:13px}
+.bookcontent .choice{background:#eaf3ed;border:1px solid #d0e2d7;border-radius:16px;padding:18px;min-height:125px}
+.bookcontent .choice b{font-size:15px}.bookcontent .choice small{font-size:12px}
+.bookcontent .choice.selected{background:#d9efe3;border:2px solid #2a9b7c;box-shadow:0 8px 20px #2c89621a}
+.bookcontent .doctoritem{background:#eaf3ed;border:1px solid #d1e3d7;border-radius:15px;padding:15px}
+.bookcontent .doctoritem b{font-size:15px}.bookcontent .doctoritem small{font-size:12px}
+.bookcontent .day,.bookcontent .time{background:#e3efe7;border:1px solid #c9dfd1;color:#22594b;font-size:14px}
+.bookcontent .day.selected,.bookcontent .time.selected{background:#287c64;color:#fff;border-color:#287c64}
+.bookcontent .summary{background:#e7f1e9;border:1px solid #cddfd2;border-radius:16px;padding:17px}
+.bookcontent .sumitem{background:#f8fbf8;border:1px solid #dce9df;border-radius:12px;padding:13px}
+.bookcontent .sumitem small{font-size:12px}.bookcontent .sumitem b{font-size:15px}
+.bookcontent .btn-primary{background:linear-gradient(135deg,#278b70,#185c4d);box-shadow:0 9px 22px #226e5628}
+.bookcontent .btn-light{background:#e4efe7;border-color:#c8ddd0}
+.bookcontent .xclose{background:#e1eee6;color:#285b4e}
+#bookActions{border-top:1px solid #d4e5d9;padding-top:18px;margin-top:18px}
+#bookActions .btn-light{background:#e3eee6}
+.patient-welcome-head{margin-bottom:18px}
+.patient-badge{display:inline-flex;align-items:center;background:#dceee3;color:#21644f;border:1px solid #c5e1d0;padding:8px 13px;border-radius:999px;font-size:13px;font-weight:900}
+.patient-form-card{background:linear-gradient(145deg,#e6f1e9,#f5f8f3);border:1px solid #cfe2d5;border-radius:20px;padding:22px;box-shadow:0 12px 28px #235c4410}
+.patient-form-card .field{margin-bottom:18px}
+.welcome-screen{text-align:center;padding:22px 10px 14px;max-width:560px;margin:auto}
+.welcome-orbit{width:104px;height:104px;margin:0 auto 20px;border-radius:32px;background:linear-gradient(145deg,#2b8c70,#174e43);display:grid;place-items:center;color:white;font-size:43px;box-shadow:0 15px 35px #286d552e;transform:rotate(-7deg);animation:welcomePop .65s cubic-bezier(.2,.8,.2,1) both}
+.welcome-screen h2{font-size:34px;margin:18px 0 8px}
+.welcome-screen p{font-size:16px;line-height:2;color:#617c70}
+.welcome-summary{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:right;background:#e5f0e8;border:1px solid #ccdfd2;border-radius:17px;padding:16px;margin:22px 0}
+.welcome-summary span{font-size:13px;color:#6c8579}.welcome-summary b{font-size:15px;color:#1d5547}
+.welcome-continue{width:100%;min-height:54px;font-size:16px}
+.text-action{border:0;background:transparent;color:#397e69;font:inherit;font-size:14px;font-weight:800;padding:14px;margin-top:4px}
+.step-chip{display:inline-block;background:#dceee3;color:#24674f;padding:7px 12px;border-radius:9px;font-size:13px;font-weight:900}
+.branch-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.branch-choice{position:relative;text-align:right;border:1px solid #cddfd3;border-radius:17px;background:linear-gradient(145deg,#edf5ef,#e1eee5);padding:19px;display:flex;flex-direction:column;gap:7px;color:#1d5144;min-height:130px;transition:transform .22s,box-shadow .22s,border-color .22s}
+.branch-choice:hover{transform:translateY(-3px);box-shadow:0 12px 24px #245d4518;border-color:#75b89b}
+.branch-choice.selected{background:#d4ecdf;border:2px solid #299776;box-shadow:0 10px 22px #27896620}
+.branch-choice-icon{font-size:25px;color:#32876a}.branch-choice b{font-size:16px}.branch-choice small{font-size:12px;color:#6a8577}
+.branch-check{position:absolute;left:14px;top:13px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#d0e3d6;color:transparent}
+.branch-choice.selected .branch-check{background:#258665;color:white}
+.time-panel{background:#e6f0e8;border:1px solid #cfe0d4;border-radius:15px;padding:15px;margin-top:14px}
+.time-panel-title{font-size:14px;font-weight:900;color:#285d4d;margin-bottom:10px}
+.admin-gate-card{position:relative;width:min(440px,100%);background:linear-gradient(145deg,#f7faf6,#e6f1e9);border:1px solid #cfe1d5;border-radius:25px;padding:36px;box-shadow:0 30px 80px #0c30264d;text-align:center;animation:rise .3s}
+.admin-gate-card .xclose{position:absolute;left:16px;top:16px;border:0;border-radius:50%;width:36px;height:36px;background:#dfede4;color:#245c4b;font-size:22px}
+.admin-gate-mark{width:65px;height:65px;margin:0 auto 15px;border-radius:21px;background:linear-gradient(145deg,#2b8c70,#174d42);display:grid;place-items:center;color:white;font-size:30px;box-shadow:0 10px 25px #286e542e}
+.admin-gate-card h2{font-size:28px;color:#17483f;margin:15px 0 7px}
+.admin-gate-card p{font-size:14px;color:#6a8177;line-height:1.9}
+.admin-gate-card .field{text-align:right;margin-top:22px}
+.admin-gate-card .field label{display:block;font-size:14px;font-weight:800;color:#285b4e;margin-bottom:8px}
+.admin-gate-card input{width:100%;height:52px;border:1px solid #c7ddd0;background:#e4f0e8;border-radius:13px;padding:12px 15px;font-size:16px;color:#17483f}
+.admin-gate-error{color:#b54444;font-size:13px;min-height:20px;margin-top:6px}
+.admin-demo-note{display:block;color:#7d9187;font-size:11px;margin-top:17px}
+.btn,.specialty,.feature,.choice,.doctoritem,.day,.time,.branch-choice,.adminnav button{transition:all .22s cubic-bezier(.2,.7,.2,1)}
+button:focus-visible,a:focus-visible{outline:3px solid #58a98a;outline-offset:3px}
+@keyframes welcomePop{0%{opacity:0;transform:translateY(12px) rotate(-12deg) scale(.8)}100%{opacity:1;transform:translateY(0) rotate(-7deg) scale(1)}}
+@media(max-width:900px){.nav{height:auto;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}.navlinks{order:3;width:100%;overflow:auto;white-space:nowrap;padding:5px 0}.navactions{margin-right:auto}.bookingmodal{grid-template-columns:235px minmax(0,1fr)}.bookcontent{padding:25px}}
+@media(max-width:620px){
+ body{font-size:15px}.container{width:calc(100% - 26px)}
+ .topline{font-size:11px}.topline .inner{justify-content:center}
+ .nav{gap:10px}.brandname{font-size:15px}.brandmark{width:39px;height:39px}
+ .navlinks{gap:18px;font-size:13px}.navactions{width:100%;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:7px}
+ .navactions .btn{padding:10px 7px;font-size:11px;min-height:43px}
+ .hero-grid{padding:34px 0 40px;gap:24px}.hero-copy p{font-size:14px}.hero-media{height:250px}
+ .section{padding:58px 0}.section-head h2{font-size:26px}.section-head p,.aboutcopy p{font-size:14px}
+ .aboutgrid{grid-template-columns:1fr;gap:25px}.aboutphoto{height:260px}
+ .specialty-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.specialty{padding:15px}.specialty h3{font-size:14px}.specialty p{font-size:11px}
+ .featuregrid{grid-template-columns:1fr 1fr;gap:10px}.feature{padding:15px}.feature h3{font-size:14px}.feature p{font-size:12px}
+ .stepsrow{grid-template-columns:1fr 1fr}.cta{padding:24px;display:block}.cta h2{font-size:20px}.cta .btn{margin-top:15px}
+ .footergrid{grid-template-columns:1fr 1fr}
+ .overlay{padding:7px;align-items:center}.bookingmodal{display:flex;flex-direction:column;width:100%;max-height:96dvh;border-radius:20px;overflow:hidden}
+ .bookside{padding:12px 15px 10px;flex:none}.sidelogo{font-size:12px;margin:0}.sidelogo small{font-size:10px}.bookside h2,.bookside>p{display:none}
+ .steps{display:flex;gap:4px;margin:10px 0 0}.step{display:flex;flex:1;flex-direction:column;gap:4px;text-align:center;margin:0;font-size:10px;min-width:0}.stepnum{width:25px;height:25px;margin:auto;font-size:11px}
+ .bookcontent{padding:18px 16px 16px;overflow-y:auto;max-height:none;min-height:0;flex:1}
+ .bookcontent h2{font-size:23px}.bookcontent .sub{font-size:13px}
+ .bookcontent .field{margin:14px 0}.bookcontent input,.bookcontent select{min-height:50px;font-size:15px}
+ .bookcontent .choicegrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.bookcontent .choice{padding:12px;min-height:112px}.bookcontent .choice b{font-size:13px}.bookcontent .choice small{font-size:10px}
+ .bookcontent .doctoritem{gap:9px;padding:12px}.bookcontent .doctoritem b{font-size:13px}
+ .bookcontent .days{gap:5px}.bookcontent .day{min-width:0;flex:1;padding:9px 3px}.bookcontent .times{gap:7px}
+ .bookcontent .summary{grid-template-columns:1fr 1fr;gap:8px;padding:11px}
+ .bookcontent .sumitem{padding:10px}.bookcontent .sumitem b{font-size:13px}
+ #bookActions{padding-top:12px;margin-top:12px;gap:9px}
+ #bookActions .btn{min-height:46px;font-size:13px;flex:1}
+ .patient-form-card{padding:16px}.welcome-screen{padding:8px 0}.welcome-screen h2{font-size:27px}.welcome-screen p{font-size:14px}
+ .welcome-orbit{width:80px;height:80px;border-radius:25px;font-size:34px}
+ .branch-choice-grid{grid-template-columns:1fr;gap:9px;margin-top:14px}.branch-choice{min-height:100px;padding:14px}.branch-choice b{font-size:15px}
+ .welcome-summary{padding:12px;margin:15px 0}.welcome-summary span{font-size:12px}.welcome-summary b{font-size:13px}
+ .admin-gate-card{padding:28px 20px}.admin-gate-card h2{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){.welcome-orbit{animation:none}}
+
+.emergency{background:#fff4f2;border-block:1px solid #ffd9d2}.emergency-card{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding:28px 32px;border:1px solid #ffd0c7;border-radius:22px;background:linear-gradient(135deg,#fff,#fff7f4)}.emergency-icon{width:58px;height:58px;display:grid;place-items:center;border-radius:18px;background:#ffe2dd;color:#bf463a;font-size:27px}.emergency-copy h2{margin:0 0 5px;color:#8d332d;font-size:22px}.emergency-copy p{margin:0;color:#7d6764;font-size:12px;line-height:1.9}.emergency .btn{background:#bf463a;color:#fff;white-space:nowrap}.request-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px;align-items:start}.request-aside{padding:27px;border-radius:20px;background:linear-gradient(145deg,#102c45,#176d86);color:white}.request-aside h2{font-size:25px;margin:8px 0}.request-aside p{font-size:12px;line-height:2;color:#c7dfe6}.request-points{display:grid;gap:11px;margin-top:22px}.request-points span{font-size:11px;display:flex;gap:8px;align-items:center}.request-points i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#ffffff1c;display:grid;place-items:center}.request-form{border:1px solid var(--line);padding:25px;border-radius:20px;background:#fff}.request-form h3{margin:0 0 7px;color:var(--navy);font-size:19px}.request-form textarea{resize:vertical;min-height:120px}.request-form .btn{width:100%;margin-top:8px}.request-note{font-size:10px;color:var(--muted);line-height:1.9;margin:10px 0 0}@media(max-width:900px){.emergency-card{grid-template-columns:auto 1fr}.emergency-card .btn{grid-column:1/-1}.request-layout{grid-template-columns:1fr}}@media(max-width:620px){.emergency-card{padding:20px;gap:13px}.emergency-copy h2{font-size:18px}.emergency-copy p{font-size:11px}.emergency-card .btn{min-height:48px}.request-aside,.request-form{padding:19px}.request-aside h2{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="topline"><div class="container inner"><span>✦ رعاية طبية بمعايير تثق بها</span><span>☎ الخط الساخن: 16781</span><span>◷ نضع راحتك وصحتك أولويتنا</span></div></div>
+<header class="container nav">
+<a class="brand" href="#"><span class="brandmark">✚</span><span class="brandname">مستشفيات الأندلسية<small>رعاية تثق بها • حياة أفضل</small></span></a>
+<nav class="navlinks"><a href="#about">عن الأندلسية</a><a href="#specialties">التخصصات</a><a href="#emergency">الطوارئ</a><a href="#doctors">الأطباء</a><a href="#contact">استشارة أو استفسار</a><a href="#faq">الأسئلة الشائعة</a></nav>
+<div class="navactions"><button class="btn btn-admin-entry" onclick="openAdminGate()">دخول الإدارة</button><button class="btn btn-light" onclick="openManage()">متابعة حجزي</button><button class="btn btn-primary" onclick="openBooking()">احجز موعدك الآن ←</button></div>
+</header>
+<main>
+<section class="hero"><div class="container hero-grid">
+<div class="hero-copy"><span class="eyebrow">نضع صحتك أولويتنا</span><h1>رعاية طبية متكاملة<br>لأن صحتك تستحق الأفضل</h1><p>في مستشفيات الأندلسية، نجمع بين الخبرة الطبية والتقنيات الحديثة والاهتمام الحقيقي بكل مريض، لنمنحك تجربة رعاية أكثر راحة واطمئنانًا.</p><div class="hero-buttons"><button class="btn btn-primary" onclick="openBooking()">ابدأ حجز موعدك <span>←</span></button><a class="btn btn-ghost" href="#specialties">اكتشف التخصصات ↓</a></div></div>
+<div class="hero-media"><div class="hero-image"><img src="https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=1200&q=85" alt="تصور بصري لمبنى مستشفى الأندلسية الحديث"></div><div class="hero-tag"><span class="hero-tag-mark">✚</span><span>مستشفيات الأندلسية<small>رعاية تثق بها… واهتمام يشبهك</small></span></div><div class="floating"><div class="float-icon">✚</div><div><b>صحتك في أيدٍ أمينة</b><small>نرافقك في كل خطوة</small></div></div></div>
+</div></section>
+<div class="trust"><div class="container trustgrid"><div class="trustitem"><div class="trusticon">♡</div><div><b>رعاية متكاملة</b><small>من التشخيص إلى المتابعة</small></div></div><div class="trustitem"><div class="trusticon">✚</div><div><b>تخصصات متعددة</b><small>خدمات طبية متنوعة</small></div></div><div class="trustitem"><div class="trusticon">▦</div><div><b>حجز أسهل</b><small>خطوات واضحة وسريعة</small></div></div><div class="trustitem"><div class="trusticon">♧</div><div><b>اهتمام بالمريض</b><small>تجربة تضعك أولًا</small></div></div></div></div>
+<section class="section emergency" id="emergency"><div class="container"><div class="emergency-card"><div class="emergency-icon">✚</div><div class="emergency-copy"><h2>حالة طارئة؟ اتصل فورًا</h2><p>في الحالات التي تهدد الحياة لا تنتظر رد نموذج إلكتروني. اتصل مباشرةً بالطوارئ أو توجّه لأقرب قسم طوارئ.</p></div><a id="emergencyCall" class="btn" href="tel:16781">اتصل بالطوارئ</a></div></div></section>
+<section class="section" id="about"><div class="container aboutgrid"><div class="aboutcopy"><span class="kicker">عن مستشفيات الأندلسية</span><h2>الطب علم… والرعاية اهتمام</h2><p>نؤمن أن الرعاية الصحية المتميزة تبدأ بالاستماع إليك وفهم احتياجاتك. نعمل على تقديم تجربة متكاملة تجمع بين الكفاءات الطبية والخدمات المساندة والاهتمام بالتفاصيل، ليكون المريض محور كل خطوة.</p><div class="tick"><i>✓</i> تجربة مريض أكثر سهولة ووضوحًا</div><div class="tick"><i>✓</i> تخصصات وخدمات طبية متنوعة</div><div class="tick"><i>✓</i> متابعة واهتمام في كل مرحلة</div><div class="tick"><i>✓</i> إمكانية اختيار الفرع والطبيب والموعد</div><button class="btn btn-primary" style="margin-top:15px" onclick="openBooking()">احجز استشارتك الآن ←</button></div><div class="aboutphoto"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1000&q=85" alt="فريق طبي" onerror="this.style.display='none'"></div></div></section>
+<section class="section soft" id="specialties"><div class="container"><div class="section-head"><span class="kicker">رعاية لكل احتياج</span><h2>استكشف التخصصات الطبية</h2><p>اختر التخصص المناسب، وتعرّف على الأطباء المتاحين، ثم احجز موعدك في خطوات بسيطة.</p></div><div class="specialty-grid" id="publicSpecialties"></div></div></section>
+<section class="section" id="features"><div class="container"><div class="section-head"><span class="kicker">تجربة صُممت حولك</span><h2>كل ما تحتاجه… في مكان واحد</h2><p>مزايا تجعل الوصول إلى الرعاية الطبية أكثر سهولة وراحة.</p></div><div class="featuregrid">
+<div class="feature"><div class="specicon">⌕</div><h3>بحث ذكي عن الطبيب</h3><p>ابحث بالاسم أو التخصص أو الفرع، واعثر على الاختيار المناسب بسرعة.</p></div>
+<div class="feature"><div class="specicon">▦</div><h3>مواعيد متاحة بوضوح</h3><p>استعرض الأيام والأوقات المتاحة فقط، واختر الوقت الأنسب لك.</p></div>
+<div class="feature"><div class="specicon">♙</div><h3>ملف حجوزاتك</h3><p>استعلم عن حجزك باستخدام رقم الحجز ورقم الهاتف، وتابع حالته.</p></div>
+<div class="feature"><div class="specicon">↻</div><h3>إدارة المواعيد</h3><p>اطلب تعديل موعدك أو إلغاءه حسب سياسة المستشفى.</p></div>
+<div class="feature"><div class="specicon">⌖</div><h3>اختيار الفرع</h3><p>حدد الفرع المناسب لك قبل استعراض الأطباء ومواعيدهم.</p></div>
+<div class="feature"><div class="specicon">✉</div><h3>تنبيهات الحجز</h3><p>تصميم جاهز لرسائل تأكيد وتذكير عبر البريد أو الرسائل القصيرة.</p></div>
+<div class="feature"><div class="specicon">◈</div><h3>ملخص قبل التأكيد</h3><p>راجع اسم الطبيب والتخصص والفرع والتاريخ والوقت قبل إرسال الطلب.</p></div>
+<div class="feature"><div class="specicon">⌘</div><h3>تجربة على كل الأجهزة</h3><p>واجهة متجاوبة ومريحة على الهاتف والتابلت والكمبيوتر.</p></div>
+<div class="feature"><div class="specicon">♧</div><h3>لوحة إدارة متكاملة</h3><p>إدارة الأطباء وجداول العمل والفروع ومتابعة الحجوزات من مكان واحد.</p></div>
+</div></div></section>
+<section class="section soft" id="doctors"><div class="container"><div class="section-head"><span class="kicker">فريق الرعاية</span><h2>اختَر طبيبك بثقة</h2><p>تظهر هنا ملفات الأطباء المنشورة من إدارة المستشفى. يمكنك بدء الحجز مباشرة من ملف الطبيب.</p></div><div class="featuregrid" id="featuredDoctors"></div></div></section>
+<section class="section" id="contact"><div class="container request-layout"><div class="request-aside"><span class="kicker" style="color:#a6e8dd">مساعدة من فريق الأندلسية</span><h2>اطلب استشارة أو اترك استفسارك</h2><p>أرسل طلبك في أي وقت. يُحفظ في لوحة الإدارة ويُرسل إلى بريد الاستقبال المُعدّ من المستشفى ليتم متابعته.</p><div class="request-points"><span><i>✓</i> طلب محفوظ برقم متابعة</span><span><i>✓</i> يصل إلى فريق الاستقبال والإدارة</span><span><i>✓</i> لا تُرسل معلومات طبية حساسة عبر النموذج</span></div></div><form class="request-form" id="patientRequestForm" onsubmit="submitPatientRequest(event)"><h3>كيف نساعدك؟</h3><p class="sub">اختر نوع الطلب واكتب تفاصيل مختصرة، وسيتابع معك الفريق.</p><div class="twocol"><div class="field"><label>نوع الطلب *</label><select name="type" required><option value="Consultation">طلب استشارة</option><option value="Inquiry">استفسار عام</option></select></div><div class="field"><label>الاسم بالكامل *</label><input name="patientName" required minlength="3" autocomplete="name" placeholder="الاسم"></div></div><div class="twocol"><div class="field"><label>رقم الهاتف *</label><input name="phone" required inputmode="tel" maxlength="11" autocomplete="tel" placeholder="01xxxxxxxxx"></div><div class="field"><label>البريد الإلكتروني (اختياري)</label><input name="email" type="email" autocomplete="email" placeholder="name@example.com"></div></div><div class="twocol"><div class="field"><label>الفرع (اختياري)</label><select name="branch" id="requestBranch"><option value="">اختر الفرع</option></select></div><div class="field"><label>التخصص (اختياري)</label><select name="specialty" id="requestSpecialty"><option value="">اختر التخصص</option></select></div></div><div class="field"><label>موضوع الطلب (اختياري)</label><input name="subject" maxlength="160" placeholder="مثال: الاستفسار عن خدمة أو طبيب"></div><div class="field"><label>رسالتك *</label><textarea name="message" required minlength="10" maxlength="3000" placeholder="اكتب تفاصيل الطلب من غير معلومات طبية شديدة الحساسية"></textarea></div><button class="btn btn-primary" type="submit">إرسال الطلب إلى فريق المستشفى ←</button><p class="request-note">يُستخدم هذا النموذج للاستشارات والاستفسارات غير العاجلة. للطوارئ اتصل مباشرةً.</p></form></div></section>
+<section class="section"><div class="container"><div class="section-head"><span class="kicker">رحلة حجز سهلة</span><h2>موعدك في أربع خطوات</h2><p>صممنا خطوات الحجز لتكون واضحة وبسيطة من البداية حتى تأكيد الطلب.</p></div><div class="stepsrow"><div class="how"><span class="kicker">01</span><strong>بياناتك الأساسية</strong><p>أدخل اسمك ورقم هاتفك واختر الفرع.</p></div><div class="how"><span class="kicker">02</span><strong>التخصص والطبيب</strong><p>استعرض التخصصات والأطباء المتاحين.</p></div><div class="how"><span class="kicker">03</span><strong>اليوم والوقت</strong><p>اختر موعدًا مناسبًا من الجدول المتاح.</p></div><div class="how"><span class="kicker">04</span><strong>راجع وأكّد</strong><p>تحقق من البيانات واحتفظ برقم حجزك.</p></div></div></div></section>
+<section class="section soft" id="faq"><div class="container"><div class="section-head"><span class="kicker">نحن هنا لمساعدتك</span><h2>الأسئلة الشائعة</h2><p>إجابات سريعة عن استخدام خدمة الحجز.</p></div><div class="faq"><details><summary>هل أحتاج إلى إنشاء حساب لحجز موعد؟</summary><p>لا، يكفي إدخال الاسم ورقم الهاتف. احفظ رقم الحجز للاستعلام والمتابعة لاحقًا.</p></details><details><summary>هل الموعد الظاهر متاح بشكل مؤكد؟</summary><p>التقويم يعرض المواعيد المحجوزة من الخادم ويمنع اختيارها. ويظل الخادم هو المرجع النهائي لمنع الحجز المزدوج عند الإرسال.</p></details><details><summary>كيف أطلب استشارة أو أرسل استفسارًا؟</summary><p>استخدم نموذج الاستشارة والاستفسار. يظهر الطلب في لوحة الإدارة ويُرسل إلى بريد الاستقبال بعد إعداد SMTP الرسمي للمستشفى.</p></details><details><summary>هل يمكن تعديل الحجز أو إلغاؤه؟</summary><p>يمكنك الاستعلام برقم الحجز والهاتف ثم إرسال طلب إلغاء، ويتابع فريق الاستقبال الحالة من لوحة الإدارة.</p></details></div></div></section>
+<section class="section"><div class="container"><div class="cta"><div><h2>خطوتك الأولى نحو رعاية أفضل تبدأ هنا</h2><p>احجز موعدك الآن واختر التخصص والطبيب والوقت المناسب لك.</p></div><button class="btn" onclick="openBooking()">احجز موعدك الآن ←</button></div></div></section>
+</main>
+<footer class="footer"><div class="container"><div class="footergrid"><div><div class="brand"><span class="brandmark">✚</span><span class="brandname" style="color:white">مستشفيات الأندلسية<small style="color:#a9c1ca">رعاية تثق بها • حياة أفضل</small></span></div><p>رعاية صحية تضع الإنسان أولًا، وتجربة طبية أكثر سهولة واهتمامًا.</p></div><div><h4>روابط سريعة</h4><p><a href="#about">عن المستشفى</a><br><a href="#specialties">التخصصات</a><br><a href="#doctors">الأطباء</a></p></div><div><h4>خدمات المرضى</h4><p><a href="#" onclick="openBooking();return false">حجز موعد</a><br><a href="#" onclick="openManage();return false">إدارة حجزي</a><br><a href="#faq">الأسئلة الشائعة</a></p></div><div><h4>تواصل معنا</h4><p>الخط الساخن: 16781<br>خدمة العملاء<br>خدمة الطوارئ: يُرجى الاتصال بالطوارئ المحلية</p></div></div><div class="footerbottom"><span>© 2026 مستشفيات الأندلسية — نموذج تصميم تجريبي</span><span>البيانات التعريفية والصور وأرقام التواصل قابلة للمراجعة قبل النشر الرسمي</span></div></div></footer>
+
+<!-- Patient booking -->
+<div class="overlay" id="bookingOverlay" onclick="if(event.target===this)closeBooking()"><div class="modal bookingmodal">
+<aside class="bookside"><div class="sidelogo">✚ مستشفيات الأندلسية<small>رحلتك نحو رعاية أفضل</small></div><h2>احجز موعدك<br>بكل سهولة</h2><p>أكمل خطوات بسيطة لنساعدك في الوصول إلى الطبيب المناسب.</p><div class="steps" id="bookSteps"><div class="step active"><i class="stepnum">1</i><span>الفرع</span></div><div class="step"><i class="stepnum">2</i><span>التخصص</span></div><div class="step"><i class="stepnum">3</i><span>الطبيب</span></div><div class="step"><i class="stepnum">4</i><span>الموعد</span></div><div class="step"><i class="stepnum">5</i><span>التأكيد</span></div></div></aside>
+<section class="bookcontent"><button class="xclose" onclick="closeBooking()">×</button><div class="counter" id="bookCounter">الخطوة 1 من 5</div><div class="progress"><span id="bookProgress"></span></div><div id="bookBody"></div><div class="actions" id="bookActions"><button class="btn btn-light" id="bookBack" onclick="bookBack()" style="visibility:hidden">رجوع</button><button class="btn btn-primary" id="bookNext" onclick="bookNext()">متابعة ←</button></div></section>
+</div></div>
+
+<!-- Appointment lookup -->
+<div class="overlay" id="manageOverlay" onclick="if(event.target===this)closeManage()"><div class="modal" style="width:min(520px,100%);padding:27px;position:relative"><button class="xclose" onclick="closeManage()">×</button><span class="kicker">خدمات المرضى</span><h2 style="font-size:21px;color:var(--navy);margin:8px 0">إدارة حجزي</h2><p class="sub">أدخل رقم الحجز ورقم الهاتف المسجل للاستعلام.</p><div class="field"><label>رقم الحجز</label><input id="lookupCode" placeholder="مثال: AND-123456"></div><div class="field"><label>رقم الهاتف</label><input id="lookupPhone" inputmode="tel" placeholder="01xxxxxxxxx"></div><button class="btn btn-primary" style="width:100%" onclick="lookupBooking()">استعلام عن الحجز ←</button><div id="lookupResult" class="manage-result"></div></div></div>
+
+<!-- Admin portal -->
+<div class="overlay" id="adminOverlay" onclick="if(event.target===this)closeAdmin()"><div class="modal adminmodal">
+<aside class="adminside"><div class="adminbrand">✚ Andalusia Admin<small>بوابة إدارة المستشفى · Demo</small></div><div class="adminnav">
+<button class="active" data-tab="dashboard" onclick="adminTab('dashboard',this)">▦ نظرة عامة</button>
+<button data-tab="doctors" onclick="adminTab('doctors',this)">♙ إدارة الأطباء</button>
+<button data-tab="appointments" onclick="adminTab('appointments',this)">▣ الحجوزات</button>
+  <button data-tab="requests" onclick="adminTab('requests',this)">✉ الاستشارات والاستفسارات</button>
+<button data-tab="specialties" onclick="adminTab('specialties',this)">✚ التخصصات</button>
+<button data-tab="branches" onclick="adminTab('branches',this)">⌖ الفروع</button>
+  <button data-tab="mail" onclick="adminTab('mail',this)">✉ سجل الإشعارات</button>
+</div><div class="adminfoot">نسخة استعراضية محلية<br>لا تستخدم بيانات مرضى حقيقية.<br><button class="btn btn-ghost btn-small" onclick="closeAdmin()" style="margin-top:8px">إغلاق البوابة</button></div></aside>
+<section class="adminmain"><div class="admintop"><div><h2 id="adminTitle">نظرة عامة</h2><p>إدارة الأطباء والمواعيد والخدمات الطبية</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-light btn-small" onclick="exportBookings()">↓ تصدير الحجوزات CSV</button><button class="btn btn-danger btn-small" onclick="logoutAdmin()">تسجيل الخروج</button></div></div><div class="admincontent" id="adminContent"></div></section>
+</div></div>
+
+<div class="overlay" id="adminGateOverlay" onclick="if(event.target===this)closeAdminGate()">
+ <div class="admin-gate-card" role="dialog" aria-modal="true" aria-labelledby="adminGateTitle">
+  <button class="xclose" onclick="closeAdminGate()" aria-label="إغلاق">×</button>
+  <div class="admin-gate-mark">✚</div><span class="patient-badge">بوابة الموظفين</span>
+  <h2 id="adminGateTitle">دخول الإدارة</h2>
+  <p>هذه المنطقة مخصصة لفريق إدارة مستشفيات الأندلسية فقط.</p>
+  <div class="field"><label for="adminPassword">كلمة مرور الإدارة</label><input id="adminEmail" type="email" placeholder="البريد الإداري" autocomplete="username" style="width:100%;margin:0 0 10px;padding:12px;border:1px solid #dce6ea;border-radius:10px"><input id="adminPassword" type="password" placeholder="أدخل كلمة المرور" onkeydown="if(event.key==='Enter')submitAdminGate()"></div>
+  <div id="adminGateError" class="admin-gate-error" aria-live="polite"></div>
+  <button class="btn btn-primary" style="width:100%;margin-top:12px" onclick="submitAdminGate()">دخول لوحة الإدارة ←</button>
+  <small class="admin-demo-note">دخول آمن للموظفين المصرح لهم</small>
+ </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script>
+function loadDB(){return {doctors:[],specialties:[],branches:[],bookings:[],outbox:[]}}
+let db=loadDB();function saveDB(){}
+const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const jsArg=v=>esc(JSON.stringify(String(v??'')));
+function toast(m){$('toast').textContent=m;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2600)}
+function renderPublic(){ $('publicSpecialties').innerHTML=db.specialties.map(s=>`<div class="specialty" onclick="openBooking(${jsArg(s.name)})"><div class="specicon">${esc(s.icon)}</div><h3>${esc(s.name)}</h3><p>${esc(s.desc||'خدمات طبية متخصصة')}</p><span>احجز في التخصص ←</span></div>`).join('');
+let docs=db.doctors.filter(d=>d.active).slice(0,3);$('featuredDoctors').innerHTML=docs.length?docs.map(d=>`<div class="feature"><div style="display:flex;align-items:center;gap:12px;margin-bottom:12px"><div class="avatar">♙</div><div><h3 style="margin:0">${esc(d.name)}</h3><small style="font-size:9px;color:var(--muted)">${esc(d.title||d.specialty)}</small></div></div><p>${esc(d.specialty)} · ${esc(d.branch)}</p><button class="btn btn-light btn-small" onclick="openBooking(${jsArg(d.specialty)},${jsArg(d.id)})">احجز مع الطبيب ←</button></div>`).join(''):'<div class="empty">سيتم عرض الأطباء المنشورين هنا بعد إضافتهم من الإدارة.</div>'}
+renderPublic();
+let booking={step:1,name:'',phone:'',branch:'',specialty:'',doctorId:'',date:'',time:'',notes:''};let weekOffset=0;
+let patientProfile=null;
+patientProfile=null; // Patient contact details are not persisted in browser storage.
+function openBooking(spec='',doctorId=''){
+if(!db.branches.length||!db.specialties.length||!db.doctors.length){toast('خدمة الحجز غير متاحة مؤقتًا؛ تأكد من اتصال الخادم');return}
+booking={step:patientProfile?'welcome':'profile',name:patientProfile?.name||'',phone:patientProfile?.phone||'',branch:'',specialty:spec||'',doctorId:doctorId||'',date:'',time:'',notes:''};
+weekOffset=0;$('bookActions').style.display='flex';$('bookNext').style.display='inline-flex';$('bookNext').textContent='متابعة ←';$('bookNext').onclick=bookNext;
+$('bookingOverlay').classList.add('show');document.body.style.overflow='hidden';renderBooking()
+}
+function beginPatientBooking(){booking.step=1;$('bookNext').style.display='inline-flex';$('bookNext').textContent='متابعة ←';renderBooking()}
+function changePatientProfile(){patientProfile=null;booking.step='profile';renderBooking()}
+function closeBooking(){$('bookingOverlay').classList.remove('show');document.body.style.overflow=''}
+function bookBack(){if(booking.step==='welcome'){booking.step='profile';renderBooking();return}if(booking.step>1){booking.step--;renderBooking()}}
+function renderBooking(){
+let s=booking.step, c=$('bookBody');
+if(s==='profile'){
+$('bookCounter').textContent='بيانات المريض';$('bookProgress').style.width='8%';$('bookBack').style.visibility='hidden';
+$('bookSteps').style.display='none';$('bookNext').style.display='inline-flex';$('bookNext').textContent='متابعة ←';
+c.innerHTML=`<div class="patient-welcome-head"><span class="patient-badge">✦ أهلاً بك في الأندلسية</span><h2>نبدأ باسمك ورقم هاتفك</h2><p class="sub">بيانات بسيطة تساعدنا نناديك باسمك ونتابع طلب حجزك بسهولة.</p></div><div class="patient-form-card"><div class="field"><label>اسم المريض بالكامل</label><input id="pName" autocomplete="name" placeholder="مثال: أحمد محمد علي" value="${esc(booking.name)}"></div><div class="field"><label>رقم الهاتف</label><input id="pPhone" inputmode="tel" autocomplete="tel" maxlength="11" placeholder="01xxxxxxxxx" value="${esc(booking.phone)}"></div><div class="hint">لا تحتاج إلى كلمة مرور أو إنشاء حساب معقد. أدخل اسمك ورقم هاتفك فقط.</div></div>`;
+return;
+}
+if(s==='welcome'){
+$('bookCounter').textContent='مرحباً بك';$('bookProgress').style.width='14%';$('bookBack').style.visibility='hidden';$('bookSteps').style.display='none';$('bookNext').style.display='none';
+c.innerHTML=`<div class="welcome-screen"><div class="welcome-orbit"><span>✚</span></div><span class="patient-badge">أهلاً وسهلاً بك في مستشفيات الأندلسية</span><h2>أهلاً ${esc(booking.name)} 👋</h2><p>سعداء بوجودك معانا. خلينا نختار لك التخصص والطبيب والموعد المناسب.</p><div class="welcome-summary"><span>الاسم</span><b>${esc(booking.name)}</b><span>رقم الهاتف</span><b dir="ltr">${esc(booking.phone)}</b></div><button class="btn btn-primary welcome-continue" onclick="beginPatientBooking()">ابدأ اختيار موعدك ←</button><button class="text-action" onclick="changePatientProfile()">تعديل بياناتي</button></div>`;
+return;
+}
+$('bookSteps').style.display='block';
+$('bookCounter').textContent=`الخطوة ${s} من 5`;$('bookProgress').style.width=(s*20)+'%';$('bookBack').style.visibility=s===1?'hidden':'visible';$('bookNext').style.display=s===5?'none':'inline-flex';$('bookNext').textContent='متابعة ←';
+$('bookSteps').querySelectorAll('.step').forEach((e,i)=>{e.classList.toggle('active',i+1===s);e.classList.toggle('done',i+1<s);e.querySelector('.stepnum').textContent=i+1<s?'✓':i+1});
+if(s===1)c.innerHTML=`<div class="step-intro"><span class="step-chip">الخطوة ١</span><h2>اختار الفرع الأقرب ليك</h2><p class="sub">حدد الفرع اللي تحب تزوره، وبعدها هنعرّفك على التخصصات والأطباء المتاحين.</p></div><div class="branch-choice-grid">${db.branches.map((b,i)=>`<button type="button" class="branch-choice ${booking.branch===b?'selected':''}" onclick="pickBranch(${jsArg(b)},this)"><span class="branch-choice-icon">${i%3===0?'⌖':i%3===1?'✦':'✚'}</span><b>${esc(b)}</b><small>عرض الأطباء والمواعيد المتاحة</small><span class="branch-check">✓</span></button>`).join('')}</div>`;
+if(s===2)c.innerHTML=`<h2>اختار التخصص الطبي</h2><p class="sub">حدد التخصص الذي تحتاج إليه لعرض الأطباء المناسبين.</p><div class="field"><input id="specSearch" placeholder="⌕ ابحث عن تخصص..." oninput="filterSpecialties(this.value)"></div><div class="choicegrid" id="specChoices">${db.specialties.map(x=>`<div class="choice ${booking.specialty===x.name?'selected':''}" onclick="pickSpecialty(${jsArg(x.name)},this)"><span class="emoji">${esc(x.icon)}</span><b>${esc(x.name)}</b><small>${esc(x.desc||'')}</small></div>`).join('')}</div>`;
+if(s===3){let doctors=db.doctors.filter(d=>d.active&&d.specialty===booking.specialty&&(!booking.branch||d.branch===booking.branch));if(booking.doctorId&&!doctors.some(d=>d.id===booking.doctorId))booking.doctorId='';c.innerHTML=`<h2>اختار الطبيب المناسب</h2><p class="sub">الأطباء المتاحون في ${esc(booking.branch)} لتخصص ${esc(booking.specialty)}.</p><div class="field"><input id="doctorSearch" placeholder="⌕ ابحث باسم الطبيب..." oninput="filterDoctorCards(this.value)"></div><div class="doctorlist" id="doctorChoices">${doctors.length?doctors.map(d=>doctorCard(d)).join(''):'<div class="empty">لا يوجد طبيب منشور لهذا التخصص في الفرع المختار حاليًا. جرّب فرعًا آخر أو تواصل مع المستشفى.</div>'}</div>`}
+if(s===4)c.innerHTML=`<h2>حدد اليوم والوقت</h2><p class="sub">المواعيد المعروضة مبنية على جدول الطبيب المسجل.</p><div class="calhead"><button onclick="moveWeek(-1)">→</button><b id="weekLabel">الأيام المتاحة</b><button onclick="moveWeek(1)">←</button></div><div class="days" id="calendarDays"></div><div class="time-panel"><div class="time-panel-title">الأوقات المتاحة</div><div class="times" id="calendarTimes"></div></div><div class="field"><label>ملاحظات اختيارية للاستقبال</label><input id="visitNotes" value="${esc(booking.notes)}" placeholder="مثال: أفضل موعدًا صباحيًا"></div>`;
+if(s===5){let d=db.doctors.find(x=>x.id===booking.doctorId);c.innerHTML=`<h2>راجع بيانات الحجز</h2><p class="sub">تأكد من صحة التفاصيل قبل إرسال طلب الحجز.</p><div class="summary"><div class="sumitem"><small>اسم المريض</small><b>${esc(booking.name)}</b></div><div class="sumitem"><small>رقم الهاتف</small><b>${esc(booking.phone)}</b></div><div class="sumitem"><small>الفرع</small><b>${esc(booking.branch)}</b></div><div class="sumitem"><small>التخصص</small><b>${esc(booking.specialty)}</b></div><div class="sumitem"><small>الطبيب</small><b>${esc(d?.name||'')}</b></div><div class="sumitem"><small>سعر الكشف (توضيحي)</small><b>${d?.fee?d.fee+' جنيه':'يحدد عند التواصل'}</b></div><div class="sumitem"><small>التاريخ</small><b>${esc(formatDate(booking.date))}</b></div><div class="sumitem"><small>الوقت</small><b>${esc(booking.time)}</b></div></div><p class="hint" style="margin-top:12px">بالضغط على تأكيد الحجز سيتم إرسال الطلب إلى خادم المستشفى وحفظه في قاعدة البيانات.</p><button class="btn btn-primary" style="width:100%;margin-top:14px" onclick="bookConfirm()">تأكيد طلب الحجز ✓</button>`}
+if(s===4)drawCalendar();
+}
+function pickBranch(branch,e){if(booking.branch!==branch){booking.specialty='';booking.doctorId='';booking.date='';booking.time=''}booking.branch=branch;document.querySelectorAll('.branch-choice').forEach(x=>x.classList.remove('selected'));e.classList.add('selected')}
+function filterSpecialties(q){document.querySelectorAll('#specChoices .choice').forEach(e=>e.style.display=e.innerText.includes(q)?'':'none')}
+function pickSpecialty(n,e){if(booking.specialty!==n){booking.doctorId='';booking.date='';booking.time=''}booking.specialty=n;document.querySelectorAll('#specChoices .choice').forEach(x=>x.classList.remove('selected'));e.classList.add('selected')}
+function doctorCard(d){return `<div class="doctoritem ${booking.doctorId===d.id?'selected':''}" onclick="pickDoctor(${jsArg(d.id)},this)"><div class="avatar">♙</div><div><b>${esc(d.name)}</b><small>${esc(d.title||d.specialty)} · ${esc(d.branch)}</small></div><span class="rate">${d.fee?d.fee+' ج.م':''}</span></div>`}
+function filterDoctorCards(q){document.querySelectorAll('#doctorChoices .doctoritem').forEach(e=>e.style.display=e.innerText.includes(q)?'flex':'none')}
+function pickDoctor(id,e){if(booking.doctorId!==id){booking.date='';booking.time=''}booking.doctorId=id;document.querySelectorAll('#doctorChoices .doctoritem').forEach(x=>x.classList.remove('selected'));e.classList.add('selected')}
+function ymd(date){return date.getFullYear()+'-'+String(date.getMonth()+1).padStart(2,'0')+'-'+String(date.getDate()).padStart(2,'0')}
+function formatDate(v){if(!v)return '';let d=new Date(v+'T12:00:00');return d.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+function drawCalendar(){let d=db.doctors.find(x=>x.id===booking.doctorId);let days=$('calendarDays');if(!days||!d)return;days.innerHTML='';let base=new Date();base.setHours(12,0,0,0);base.setDate(base.getDate()+1+weekOffset*7);let start=new Date(base);let names=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];for(let i=0;i<7;i++){let dt=new Date(start);dt.setDate(start.getDate()+i);let key=ymd(dt);let isDay=d.days.includes(dt.getDay());let b=document.createElement('button');b.className='day'+(booking.date===key?' selected':'');b.disabled=!isDay||dt<new Date(new Date().setHours(0,0,0,0));b.innerHTML=`<small>${names[dt.getDay()]}</small><b>${dt.getDate()}</b>`;b.onclick=()=>{booking.date=key;booking.time='';drawCalendar()};days.appendChild(b)}$('weekLabel').textContent=base.toLocaleDateString('ar-EG',{month:'long',year:'numeric'});let times=$('calendarTimes');times.innerHTML='';if(!booking.date){times.innerHTML='<span class="hint">اختر يومًا لعرض الأوقات المتاحة.</span>';return}let [sh,sm]=d.start.split(':').map(Number),[eh,em]=d.end.split(':').map(Number);let cur=sh*60+sm,end=eh*60+em,slot=d.duration||30;let count=0;for(;cur+slot<=end;cur+=slot){let hh=String(Math.floor(cur/60)).padStart(2,'0'),mm=String(cur%60).padStart(2,'0'),t=hh+':'+mm;let taken=db.bookings.some(b=>b.doctorId===d.id&&b.date===booking.date&&b.time===t&&b.status!=='ملغي');let label=new Date('2000-01-01T'+t).toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'});let btn=document.createElement('button');btn.className='time'+(booking.time===t?' selected':'');btn.disabled=taken;btn.textContent=taken?'محجوز':label;btn.title=taken?'هذا الموعد محجوز بالفعل':'';btn.onclick=()=>{booking.time=t;drawCalendar()};times.appendChild(btn);count++}if(!count)times.innerHTML='<span class="hint">لا توجد فترات كافية في جدول هذا الطبيب.</span>'}
+function moveWeek(n){weekOffset+=n;drawCalendar()}
+function bookNext(){
+let s=booking.step;
+if(s==='profile'){
+booking.name=$('pName').value.trim();booking.phone=$('pPhone').value.trim();
+if(booking.name.length<3){toast('اكتب اسمك بشكل صحيح من فضلك');return}
+if(!/^01[0125][0-9]{8}$/.test(booking.phone)){toast('اكتب رقم هاتف مصري صحيح من 11 رقمًا');return}
+patientProfile={name:booking.name,phone:booking.phone};
+booking.step='welcome';renderBooking();return;
+}
+if(s===1&&!booking.branch){toast('اختار الفرع الأقرب ليك');return}
+if(s===2&&!booking.specialty){toast('اختر التخصص الطبي');return}
+if(s===3&&!booking.doctorId){toast('اختر الطبيب المناسب');return}
+if(s===4){booking.notes=$('visitNotes')?.value||'';if(!booking.date||!booking.time){toast('اختر اليوم والوقت المناسب');return}let taken=db.bookings.some(b=>b.doctorId===booking.doctorId&&b.date===booking.date&&b.time===booking.time&&b.status!=='ملغي');if(taken){toast('هذا الموعد تم حجزه للتو، اختر وقتًا آخر');booking.time='';drawCalendar();return}}
+if(s<5){booking.step++;renderBooking()}
+}
+function bookConfirm(){let d=db.doctors.find(x=>x.id===booking.doctorId);if(!d){toast('الطبيب غير متاح');return}if(db.bookings.some(b=>b.doctorId===d.id&&b.date===booking.date&&b.time===booking.time&&b.status!=='ملغي')){toast('عذرًا، هذا الوقت لم يعد متاحًا');booking.step=4;renderBooking();return}let code='AND-'+Math.floor(100000+Math.random()*900000);let rec={id:code,patient:booking.name,phone:booking.phone,branch:booking.branch,specialty:booking.specialty,doctorId:d.id,doctor:d.name,date:booking.date,time:booking.time,fee:d.fee,status:'قيد المراجعة',notes:booking.notes,created:new Date().toISOString()};db.bookings.unshift(rec);saveDB();$('bookActions').style.display='none';$('bookCounter').textContent='تم إرسال طلب الحجز';$('bookProgress').style.width='100%';$('bookBody').innerHTML=`<div class="success"><div class="successicon">✓</div><h2 style="color:var(--navy)">تم استلام طلب الحجز</h2><p>شكرًا ${esc(rec.patient)}. تم حفظ طلبك في هذه النسخة التجريبية.<br>حالة الحجز: قيد المراجعة. احتفظ برقم الطلب للاستعلام عنه.</p><div class="code">${code}</div><p>الطبيب: ${esc(rec.doctor)}<br>الفرع: ${esc(rec.branch)}<br>الموعد: ${esc(formatDate(rec.date))} — ${esc(rec.time)}</p><button class="btn btn-primary" onclick="closeBooking();openManage('${code}','${esc(rec.phone)}')">متابعة الحجز</button></div>`;renderAdminIfOpen()}
+$('bookNext').onclick=bookNext;
+function openManage(code='',phone=''){$('manageOverlay').classList.add('show');$('lookupCode').value=code;$('lookupPhone').value=phone;$('lookupResult').innerHTML='';document.body.style.overflow='hidden';if(code)lookupBooking()}
+function closeManage(){$('manageOverlay').classList.remove('show');document.body.style.overflow=''}
+function lookupBooking(){let code=$('lookupCode').value.trim().toUpperCase(),phone=$('lookupPhone').value.trim();let b=db.bookings.find(x=>x.id.toUpperCase()===code&&x.phone===phone);if(!b){$('lookupResult').innerHTML='<div class="panel" style="font-size:10px;color:var(--danger)">لم نعثر على حجز مطابق. راجع رقم الحجز ورقم الهاتف.</div>';return}let canCancel=b.status!=='ملغي'&&b.status!=='مكتمل';$('lookupResult').innerHTML=`<div class="panel"><div class="panelhead"><h3>تفاصيل الحجز</h3><span class="status ${b.status==='ملغي'?'cancel':b.status==='قيد المراجعة'?'pending':''}">${esc(b.status)}</span></div><p style="font-size:10px;line-height:2.2;color:#4e6573;margin:0">رقم الحجز: <b>${esc(b.id)}</b><br>المريض: ${esc(b.patient)}<br>الطبيب: ${esc(b.doctor)}<br>التخصص: ${esc(b.specialty)}<br>الفرع: ${esc(b.branch)}<br>التاريخ: ${esc(formatDate(b.date))}<br>الوقت: ${esc(b.time)}</p>${canCancel?`<button class="btn btn-danger btn-small" style="margin-top:12px" onclick="requestCancel('${b.id}')">طلب إلغاء الحجز</button>`:''}</div>`}
+function requestCancel(id){let b=db.bookings.find(x=>x.id===id);if(!b)return;b.status='طلب إلغاء';saveDB();toast('تم تسجيل طلب الإلغاء في النسخة التجريبية');lookupBooking();renderAdminIfOpen()}
+function openAdmin(){ $('adminOverlay').classList.add('show');document.body.style.overflow='hidden';adminTab('dashboard',document.querySelector('[data-tab="dashboard"]'))}
+function closeAdmin(){$('adminOverlay').classList.remove('show');document.body.style.overflow=''}
+function adminTab(tab,el){document.querySelectorAll('.adminnav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));let titles={dashboard:'نظرة عامة',doctors:'إدارة الأطباء',appointments:'إدارة الحجوزات',specialties:'التخصصات الطبية',branches:'الفروع',mail:'سجل دعوات البريد'};$('adminTitle').textContent=titles[tab];let c=$('adminContent');if(tab==='dashboard')renderDashboard(c);if(tab==='doctors')renderDoctors(c);if(tab==='appointments')renderAppointments(c);if(tab==='specialties')renderSpecsAdmin(c);if(tab==='branches')renderBranches(c);if(tab==='mail')renderMail(c)}
+function renderAdminIfOpen(){if($('adminOverlay').classList.contains('show')){let active=document.querySelector('.adminnav button.active');if(active)adminTab(active.dataset.tab,active)}}
+function renderDashboard(c){let today=ymd(new Date()),todayCount=db.bookings.filter(b=>b.date===today&&b.status!=='ملغي').length,pending=db.bookings.filter(b=>b.status==='قيد المراجعة'||b.status==='طلب إلغاء').length;c.innerHTML=`<div class="stats"><div class="stat"><small>إجمالي الأطباء</small><b>${db.doctors.length}</b></div><div class="stat"><small>الأطباء المنشورون</small><b>${db.doctors.filter(d=>d.active).length}</b></div><div class="stat"><small>إجمالي الحجوزات</small><b>${db.bookings.length}</b></div><div class="stat"><small>تحتاج متابعة</small><b>${pending}</b></div></div><div class="panel"><div class="panelhead"><h3>آخر الحجوزات</h3><button class="btn btn-light btn-small" onclick="adminTab('appointments',document.querySelector('[data-tab=appointments]'))">عرض الكل</button></div>${db.bookings.length?bookingTable(db.bookings.slice(0,6)):'<div class="empty">لا توجد حجوزات حتى الآن.</div>'}</div><div class="panel"><div class="panelhead"><h3>إجراءات سريعة</h3></div><button class="btn btn-primary btn-small" onclick="adminTab('doctors',document.querySelector('[data-tab=doctors]'))">＋ إضافة طبيب جديد</button> <button class="btn btn-light btn-small" onclick="adminTab('specialties',document.querySelector('[data-tab=specialties]'))">إدارة التخصصات</button></div>`}
+function bookingTable(rows){return `<div class="tablewrap"><table><thead><tr><th>رقم الحجز</th><th>المريض</th><th>الطبيب</th><th>التاريخ</th><th>الوقت</th><th>الحالة</th></tr></thead><tbody>${rows.map(b=>`<tr><td>${esc(b.id)}</td><td>${esc(b.patient)}</td><td>${esc(b.doctor)}</td><td>${esc(b.date)}</td><td>${esc(b.time)}</td><td><span class="status ${b.status==='ملغي'?'cancel':b.status==='قيد المراجعة'||b.status==='طلب إلغاء'?'pending':''}">${esc(b.status)}</span></td></tr>`).join('')}</tbody></table></div>`}
+function renderDoctors(c){c.innerHTML=`<div class="panel"><div class="panelhead"><h3>إضافة طبيب / دعوة للانضمام</h3><span class="status pending">إدارة فقط</span></div><form id="legacyDoctorForm" onsubmit="addDoctor(event)"><div class="formgrid"><div class="adminfield"><label>اسم الطبيب *</label><input name="name" required placeholder="د. الاسم بالكامل"></div><div class="adminfield"><label>البريد الإلكتروني *</label><input name="email" type="email" required placeholder="doctor@hospital.com"></div><div class="adminfield"><label>التخصص *</label><select name="specialty" required>${db.specialties.map(s=>`<option>${esc(s.name)}</option>`).join('')}</select></div><div class="adminfield"><label>الفرع *</label><select name="branch" required>${db.branches.map(b=>`<option>${esc(b)}</option>`).join('')}</select></div><div class="adminfield"><label>المسمى الوظيفي</label><input name="title" placeholder="استشاري / أخصائي"></div><div class="adminfield"><label>رقم الهاتف (اختياري)</label><input name="phone" placeholder="01xxxxxxxxx"></div><div class="adminfield"><label>سعر الكشف (جنيه)</label><input name="fee" type="number" min="0" value="0"></div><div class="adminfield"><label>مدة الكشف (دقيقة)</label><select name="duration"><option>15</option><option selected>30</option><option>45</option><option>60</option></select></div><div class="adminfield"><label>بداية العمل</label><input name="start" type="time" value="09:00" required></div><div class="adminfield"><label>نهاية العمل</label><input name="end" type="time" value="14:00" required></div></div><div class="adminfield" style="margin-top:12px"><label>أيام العمل</label><div class="dayschecks">${['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'].map((d,i)=>`<label><input type="checkbox" name="days" value="${i}" ${i<5?'checked':''}> ${d}</label>`).join('')}</div></div><p class="hint">إضافة الطبيب تنشئ دعوة تجريبية في سجل البريد. إرسال الدعوة فعليًا وتفعيل حساب الطبيب يحتاج خادم بريد ونظام هوية وصلاحيات.</p><button class="btn btn-primary btn-small" type="submit">＋ حفظ الطبيب وإنشاء دعوة</button></form></div><div class="panel"><div class="panelhead"><h3>قائمة الأطباء (${db.doctors.length})</h3></div>${db.doctors.length?`<div class="tablewrap"><table><thead><tr><th>الطبيب</th><th>التخصص</th><th>الفرع</th><th>البريد</th><th>الحالة</th><th>إجراء</th></tr></thead><tbody>${db.doctors.map(d=>`<tr><td>${esc(d.name)}</td><td>${esc(d.specialty)}</td><td>${esc(d.branch)}</td><td>${esc(d.email)}</td><td><span class="status ${d.active?'':'cancel'}">${d.active?'منشور':'متوقف'}</span></td><td><button class="btn btn-light btn-small" onclick="toggleDoctor('${d.id}')">${d.active?'إيقاف':'نشر'}</button> <button class="btn btn-danger btn-small" onclick="deleteDoctor('${d.id}')">حذف</button></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">لم تتم إضافة أطباء بعد.</div>'}</div>`}
+function addDoctor(e){e.preventDefault();let f=new FormData(e.target),days=f.getAll('days').map(Number);if(!days.length){toast('حدد يوم عمل واحدًا على الأقل');return}if(f.get('end')<=f.get('start')){toast('وقت نهاية العمل يجب أن يكون بعد البداية');return}if(db.doctors.some(d=>d.email.toLowerCase()===String(f.get('email')).toLowerCase())){toast('هذا البريد مسجل بالفعل');return}let d={id:'D'+Date.now().toString().slice(-7),name:f.get('name').trim(),email:f.get('email').trim(),specialty:f.get('specialty'),branch:f.get('branch'),title:f.get('title').trim(),phone:f.get('phone').trim(),fee:Number(f.get('fee')||0),duration:Number(f.get('duration')),start:f.get('start'),end:f.get('end'),days,active:true};db.doctors.push(d);db.outbox.unshift({id:'INV-'+Date.now(),email:d.email,doctor:d.name,created:new Date().toISOString(),status:'جاهزة للإرسال بعد ربط البريد'});saveDB();toast('تم حفظ الطبيب وإنشاء دعوة تجريبية');renderPublic();renderDoctors($('adminContent'))}
+function toggleDoctor(id){let d=db.doctors.find(x=>x.id===id);if(d){d.active=!d.active;saveDB();renderPublic();renderDoctors($('adminContent'));toast(d.active?'تم نشر الطبيب':'تم إيقاف الطبيب')}}
+function deleteDoctor(id){if(!confirm('هل تريد حذف الطبيب؟ سيتم الإبقاء على الحجوزات القديمة كسجل.'))return;db.doctors=db.doctors.filter(x=>x.id!==id);saveDB();renderPublic();renderDoctors($('adminContent'));toast('تم حذف الطبيب من قائمة النشر')}
+function renderAppointments(c){c.innerHTML=`<div class="panel"><div class="panelhead"><h3>كل الحجوزات (${db.bookings.length})</h3><select id="bookingFilter" onchange="filterBookings()" style="border:1px solid var(--line);border-radius:8px;padding:7px;font-size:9px"><option value="">كل الحالات</option><option>قيد المراجعة</option><option>مؤكد</option><option>طلب إلغاء</option><option>ملغي</option></select></div><div id="bookingTable">${db.bookings.length?bookingAdminRows(db.bookings):'<div class="empty">لا توجد حجوزات بعد.</div>'}</div></div>`}
+function bookingAdminRows(rows){return `<div class="tablewrap"><table><thead><tr><th>رقم الحجز</th><th>المريض / الهاتف</th><th>التخصص والطبيب</th><th>الفرع</th><th>التاريخ والوقت</th><th>الحالة</th><th>إجراء</th></tr></thead><tbody>${rows.map(b=>`<tr><td>${esc(b.id)}</td><td>${esc(b.patient)}<br>${esc(b.phone)}</td><td>${esc(b.specialty)}<br>${esc(b.doctor)}</td><td>${esc(b.branch)}</td><td>${esc(b.date)}<br>${esc(b.time)}</td><td><span class="status ${b.status==='ملغي'?'cancel':b.status!=='مؤكد'?'pending':''}">${esc(b.status)}</span></td><td>${b.status==='قيد المراجعة'||b.status==='طلب إلغاء'?`<button class="btn btn-primary btn-small" onclick="setBookingStatus('${b.id}','مؤكد')">تأكيد</button>`:''} ${b.status!=='ملغي'?`<button class="btn btn-danger btn-small" onclick="setBookingStatus('${b.id}','ملغي')">إلغاء</button>`:''}</td></tr>`).join('')}</tbody></table></div>`}
+function filterBookings(){let v=$('bookingFilter').value;let rows=db.bookings.filter(b=>!v||b.status===v);$('bookingTable').innerHTML=rows.length?bookingAdminRows(rows):'<div class="empty">لا توجد نتائج لهذه الحالة.</div>'}
+function setBookingStatus(id,status){let b=db.bookings.find(x=>x.id===id);if(b){b.status=status;saveDB();renderAppointments($('adminContent'));toast('تم تحديث حالة الحجز')}}
+function renderSpecsAdmin(c){c.innerHTML=`<div class="panel"><div class="panelhead"><h3>إضافة تخصص</h3></div><form onsubmit="addSpec(event)" class="formgrid"><div class="adminfield"><label>اسم التخصص</label><input name="name" required></div><div class="adminfield"><label>وصف مختصر</label><input name="desc"></div><div class="adminfield"><label>رمز / أيقونة</label><input name="icon" value="✚" maxlength="3"></div><div style="align-self:end"><button class="btn btn-primary btn-small">إضافة التخصص</button></div></form></div><div class="panel"><div class="panelhead"><h3>التخصصات (${db.specialties.length})</h3></div>${db.specialties.map((s,i)=>`<div style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #edf1f3"><span class="specicon" style="margin:0;width:34px;height:34px">${esc(s.icon)}</span><div style="flex:1"><b style="font-size:10px">${esc(s.name)}</b><div style="font-size:9px;color:var(--muted)">${esc(s.desc||'')}</div></div><button class="btn btn-danger btn-small" onclick="deleteSpec(${i})">حذف</button></div>`).join('')}</div>`}
+function addSpec(e){e.preventDefault();let f=new FormData(e.target),name=f.get('name').trim();if(db.specialties.some(x=>x.name===name)){toast('التخصص موجود بالفعل');return}db.specialties.push({name,desc:f.get('desc'),icon:f.get('icon')||'✚'});saveDB();renderPublic();renderSpecsAdmin($('adminContent'));toast('تمت إضافة التخصص')}
+function deleteSpec(i){let n=db.specialties[i].name;if(db.doctors.some(d=>d.specialty===n)){toast('لا يمكن حذف تخصص مرتبط بأطباء');return}db.specialties.splice(i,1);saveDB();renderPublic();renderSpecsAdmin($('adminContent'))}
+function renderBranches(c){c.innerHTML=`<div class="panel"><div class="panelhead"><h3>إضافة فرع جديد</h3></div><form onsubmit="addBranch(event)" class="formgrid"><div class="adminfield"><label>اسم الفرع</label><input name="name" required placeholder="فرع ..."></div><div style="align-self:end"><button class="btn btn-primary btn-small">إضافة الفرع</button></div></form></div><div class="panel"><div class="panelhead"><h3>الفروع (${db.branches.length})</h3></div>${db.branches.map((b,i)=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:9px;border-bottom:1px solid #edf1f3;font-size:10px">${esc(b)}<button class="btn btn-danger btn-small" onclick="deleteBranch(${i})">حذف</button></div>`).join('')}</div>`}
+function addBranch(e){e.preventDefault();let name=new FormData(e.target).get('name').trim();if(db.branches.includes(name)){toast('الفرع موجود بالفعل');return}db.branches.push(name);saveDB();renderBranches($('adminContent'));toast('تمت إضافة الفرع')}
+function deleteBranch(i){let b=db.branches[i];if(db.doctors.some(d=>d.branch===b)){toast('انقل الأطباء إلى فرع آخر أولًا');return}db.branches.splice(i,1);saveDB();renderBranches($('adminContent'))}
+function renderMail(c){c.innerHTML=`<div class="panel"><div class="panelhead"><h3>دعوات الأطباء عبر البريد الإلكتروني</h3><span class="status pending">محاكاة محلية</span></div><p class="hint">عند إضافة طبيب، ينشئ النظام سجل دعوة مبدئي. لا يتم إرسال بريد حقيقي في هذا الملف المستقل. يلزم إعداد خدمة بريد من جهة الخادم مع رابط تفعيل مؤقت وآمن.</p>${db.outbox.length?`<div class="tablewrap"><table><thead><tr><th>الطبيب</th><th>البريد</th><th>مرجع الدعوة</th><th>تاريخ الإنشاء</th><th>الحالة</th></tr></thead><tbody>${db.outbox.map(m=>`<tr><td>${esc(m.doctor)}</td><td>${esc(m.email)}</td><td>${esc(m.id)}</td><td>${new Date(m.created).toLocaleString('ar-EG')}</td><td><span class="status pending">${esc(m.status)}</span></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">لا توجد دعوات حتى الآن. أضف طبيبًا لإنشاء دعوة.</div>'}</div><div class="panel"><h3 style="font-size:11px">آلية التفعيل المقترحة في النسخة الإنتاجية</h3><p class="hint">1. المدير ينشئ ملف الطبيب. 2. الخادم ينشئ رابط تفعيل عشوائيًا محدود الصلاحية. 3. تُرسل رسالة إلى البريد. 4. الطبيب يحدد كلمة مرور ويفعّل الحساب. 5. تُمنح له صلاحياته المحددة فقط.</p></div>`}
+function exportBookings(){if(!db.bookings.length){toast('لا توجد حجوزات لتصديرها');return}let cols=['رقم الحجز','المريض','الهاتف','التخصص','الطبيب','الفرع','التاريخ','الوقت','الحالة'];let rows=db.bookings.map(b=>[b.id,b.patient,b.phone,b.specialty,b.doctor,b.branch,b.date,b.time,b.status]);let csv='\uFEFF'+[cols,...rows].map(r=>r.map(x=>'"'+String(x??'').replace(/"/g,'""')+'"').join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='andalusia-bookings.csv';a.click();URL.revokeObjectURL(a.href);toast('تم تجهيز ملف الحجوزات')}
+function openAdminGate(){$('adminGateOverlay').classList.add('show');document.body.style.overflow='hidden';setTimeout(()=>$('adminPassword')?.focus(),100)}
+function closeAdminGate(){$('adminGateOverlay').classList.remove('show');document.body.style.overflow=''}
+// Admin access is authenticated only by the server API; no client-side password bypass.
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeBooking();closeManage();closeAdmin();closeAdminGate()}});
+</script>
+
+<script>
+/* Andalusia API bridge: .NET 8 backend */
+const defaultApiBase = window.location.port==='5500'
+ ? window.location.protocol+'//'+window.location.hostname+':5080/api'
+ : window.location.origin+'/api';
+const ANDALUSIA_API = window.ANDALUSIA_API || defaultApiBase;
+let andalusiaToken = sessionStorage.getItem('andalusia_admin_token') || '';
+const apiHeaders = () => ({'Content-Type':'application/json', ...(andalusiaToken ? {'Authorization':'Bearer '+andalusiaToken} : {})});
+async function andalusiaApi(path, options={}) {
+  const response = await fetch(ANDALUSIA_API + path, {...options, headers:{...apiHeaders(), ...(options.headers||{})}});
+  const payload = response.status===204 ? null : await response.json().catch(()=>null);
+  if(!response.ok) throw new Error(payload?.message || payload?.title || 'تعذر الاتصال بالخادم');
+  return payload;
+}
+function mapApiBooking(x){
+ return {id:x.code||x.id, patient:x.patientName||x.patient, phone:x.phone, branch:x.branch, specialty:x.specialty,
+ doctorId:x.doctorId, doctor:x.doctorName||x.doctor, date:(x.date||'').slice(0,10), time:x.time,
+ fee:x.fee, status:({'Pending':'قيد المراجعة','Confirmed':'مؤكد','CancellationRequested':'طلب إلغاء','Cancelled':'ملغي','Completed':'مكتمل','Rejected':'مرفوض'}[x.status]||x.status||'قيد المراجعة'), notes:x.notes, created:x.createdAt||x.created};
+}
+const availabilityCache = new Map();
+let availabilityRequest = 0;
+async function getBookedTimes(doctorId,date){
+ const cacheKey=doctorId+'|'+date;
+ if(availabilityCache.has(cacheKey)) return availabilityCache.get(cacheKey);
+ const result=await andalusiaApi('/doctors/'+encodeURIComponent(doctorId)+'/availability?date='+encodeURIComponent(date));
+ const bookedTimes=Array.isArray(result?.bookedTimes)?result.bookedTimes:[];
+ availabilityCache.set(cacheKey,bookedTimes);
+ return bookedTimes;
+}
+window.drawCalendar=function(){
+ const d=db.doctors.find(x=>x.id===booking.doctorId),days=$('calendarDays');
+ if(!days||!d)return;
+ days.innerHTML='';
+ const base=new Date();base.setHours(12,0,0,0);base.setDate(base.getDate()+1+weekOffset*7);
+ const start=new Date(base),names=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+ for(let i=0;i<7;i++){
+  const dt=new Date(start);dt.setDate(start.getDate()+i);
+  const key=ymd(dt),isDay=d.days.includes(dt.getDay()),button=document.createElement('button');
+  button.className='day'+(booking.date===key?' selected':'');
+  button.disabled=!isDay||dt<new Date(new Date().setHours(0,0,0,0));
+  button.innerHTML=`<small>${names[dt.getDay()]}</small><b>${dt.getDate()}</b>`;
+  button.onclick=async()=>{
+   booking.date=key;booking.time='';booking.bookedTimes=null;drawCalendar();
+   const requestId=++availabilityRequest;
+   try{
+    const bookedTimes=await getBookedTimes(d.id,key);
+    if(requestId===availabilityRequest&&booking.doctorId===d.id&&booking.date===key){booking.bookedTimes=bookedTimes;drawCalendar()}
+   }catch(err){
+    if(requestId===availabilityRequest&&booking.doctorId===d.id&&booking.date===key){booking.bookedTimes=[];drawCalendar();toast('تعذر تحديث الأوقات المحجوزة؛ سيتم التأكيد من الموعد عند الحفظ')}
+   }
+  };
+  days.appendChild(button);
+ }
+ $('weekLabel').textContent=base.toLocaleDateString('ar-EG',{month:'long',year:'numeric'});
+ const times=$('calendarTimes');times.innerHTML='';
+ if(!booking.date){times.innerHTML='<span class="hint">اختر يومًا لعرض الأوقات المتاحة.</span>';return}
+ if(!Array.isArray(booking.bookedTimes)){times.innerHTML='<span class="hint">جارٍ تحميل الأوقات المتاحة...</span>';return}
+ const [sh,sm]=d.start.split(':').map(Number),[eh,em]=d.end.split(':').map(Number),end=eh*60+em,slot=d.duration||30;
+ let count=0;
+ for(let current=sh*60+sm;current+slot<=end;current+=slot){
+  const time=String(Math.floor(current/60)).padStart(2,'0')+':'+String(current%60).padStart(2,'0');
+  const taken=booking.bookedTimes.includes(time)||db.bookings.some(b=>b.doctorId===d.id&&b.date===booking.date&&b.time===time&&b.status!=='ملغي');
+  const label=new Date('2000-01-01T'+time).toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'}),button=document.createElement('button');
+  button.className='time'+(booking.time===time?' selected':'');button.disabled=taken;button.textContent=taken?'محجوز':label;button.title=taken?'هذا الموعد محجوز بالفعل':'';
+  button.onclick=()=>{booking.time=time;drawCalendar()};times.appendChild(button);count++;
+ }
+ if(!count)times.innerHTML='<span class="hint">لا توجد فترات كافية في جدول هذا الطبيب.</span>';
+};
+let patientRequests=[];
+let emailNotifications=[];
+const requestTypeLabel={Consultation:'استشارة',Inquiry:'استفسار'};
+const requestStatusLabel={New:'جديد',InProgress:'قيد المتابعة',Closed:'مغلق'};
+const notificationStatusLabel={Queued:'في انتظار الإرسال',WaitingForConfiguration:'بانتظار إعداد البريد',Retry:'إعادة محاولة',Sent:'تم الإرسال',Failed:'تعذر الإرسال'};
+function populatePatientRequestOptions(){
+ const branch=$('requestBranch'),specialty=$('requestSpecialty');
+ if(branch)branch.innerHTML='<option value="">اختر الفرع</option>'+db.branches.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');
+ if(specialty)specialty.innerHTML='<option value="">اختر التخصص</option>'+db.specialties.map(x=>`<option value="${esc(x.name)}">${esc(x.name)}</option>`).join('');
+}
+async function refreshSiteInfo(){
+ try{
+  const info=await andalusiaApi('/site-info'),phone=String(info.emergencyPhone||info.hotline||'').trim(),call=$('emergencyCall');
+  if(call&&phone){call.href='tel:'+phone.replace(/[^0-9+]/g,'');call.textContent='اتصل بالطوارئ: '+phone}
+ }catch(_){/* Static emergency fallback remains available when the API is offline. */}
+}
+window.submitPatientRequest=async function(event){
+ event.preventDefault();const form=event.currentTarget,data=new FormData(form),phone=String(data.get('phone')||'').trim();
+ if(!/^01[0125][0-9]{8}$/.test(phone)){toast('اكتب رقم هاتف مصري صحيح من 11 رقمًا');return}
+ const submit=form.querySelector('button[type="submit"]');submit.disabled=true;
+ try{
+  const result=await andalusiaApi('/requests',{method:'POST',body:JSON.stringify({type:data.get('type'),patientName:String(data.get('patientName')||'').trim(),phone,email:String(data.get('email')||'').trim(),branch:data.get('branch')||null,specialty:data.get('specialty')||null,subject:String(data.get('subject')||'').trim()||null,message:String(data.get('message')||'').trim()})});
+  form.reset();toast('تم استلام طلبك. رقم المتابعة: '+result.code);
+ }catch(err){toast(err.message||'تعذر إرسال الطلب، حاول مرة أخرى')}
+ finally{submit.disabled=false}
+};
+function mapPatientRequest(item){return {code:item.code,type:item.type,patientName:item.patientName,phone:item.phone,email:item.email||'',branch:item.branch||'',specialty:item.specialty||'',subject:item.subject||'',message:item.message,status:item.status,createdAt:item.createdAt}}
+async function refreshServerRequests(){patientRequests=(await andalusiaApi('/admin/requests')).map(mapPatientRequest)}
+async function refreshServerNotifications(){emailNotifications=await andalusiaApi('/admin/notifications')}
+window.renderPatientRequests=function(c){
+ const rows=patientRequests;
+ c.innerHTML=`<div class="panel"><div class="panelhead"><h3>طلبات المرضى (${rows.length})</h3><span class="status pending">تصل تلقائيًا للبريد بعد إعداد SMTP</span></div>${rows.length?`<div class="tablewrap"><table><thead><tr><th>رقم الطلب</th><th>النوع</th><th>المريض / الهاتف</th><th>التفاصيل</th><th>تاريخ الإرسال</th><th>الحالة</th><th>إجراء</th></tr></thead><tbody>${rows.map(item=>`<tr><td>${esc(item.code)}</td><td>${esc(requestTypeLabel[item.type]||item.type)}</td><td>${esc(item.patientName)}<br>${esc(item.phone)}${item.email?'<br>'+esc(item.email):''}</td><td>${esc(item.subject||'بدون عنوان')}<br><span title="${esc(item.message)}">${esc(item.message.length>70?item.message.slice(0,70)+'…':item.message)}</span></td><td>${item.createdAt?new Date(item.createdAt).toLocaleString('ar-EG'):''}</td><td><span class="status ${item.status==='New'?'pending':item.status==='Closed'?'cancel':''}">${esc(requestStatusLabel[item.status]||item.status)}</span></td><td>${item.status==='New'?`<button class="btn btn-primary btn-small" onclick="updatePatientRequest(${jsArg(item.code)},'InProgress')">بدء المتابعة</button>`:''}${item.status!=='Closed'?` <button class="btn btn-light btn-small" onclick="updatePatientRequest(${jsArg(item.code)},'Closed')">إغلاق</button>`:''}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">لا توجد طلبات مرضى حتى الآن.</div>'}</div>`;
+};
+window.updatePatientRequest=async function(code,status){
+ try{await andalusiaApi('/admin/requests/'+encodeURIComponent(code)+'/status',{method:'PATCH',body:JSON.stringify({status})});await refreshServerRequests();renderPatientRequests($('adminContent'));toast('تم تحديث حالة الطلب')}
+ catch(err){toast(err.message||'تعذر تحديث الطلب')}
+};
+window.renderMail=function(c){
+ c.innerHTML=`<div class="panel"><div class="panelhead"><h3>طابور البريد الإداري (${emailNotifications.length})</h3><span class="status pending">يُرسل في الخلفية</span></div><p class="hint">كل حجز، طلب إلغاء، استشارة واستفسار ينشئ رسالة في هذا السجل. أدخل إعدادات SMTP في متغيرات البيئة أو إعدادات الإنتاج لتصل الرسائل إلى بريد الاستقبال.</p>${emailNotifications.length?`<div class="tablewrap"><table><thead><tr><th>المرجع</th><th>النوع</th><th>العنوان</th><th>الحالة</th><th>المحاولات</th><th>وقت الإنشاء</th><th>ملاحظة</th></tr></thead><tbody>${emailNotifications.map(item=>`<tr><td>${esc(item.referenceCode)}</td><td>${esc(item.type)}</td><td>${esc(item.subject)}</td><td><span class="status ${item.status==='Sent'?'':item.status==='Failed'?'cancel':'pending'}">${esc(notificationStatusLabel[item.status]||item.status)}</span></td><td>${esc(item.attempts)}</td><td>${item.createdAt?new Date(item.createdAt).toLocaleString('ar-EG'):''}</td><td>${esc(item.lastError||'—')}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">لا توجد رسائل في الطابور بعد.</div>'}</div>`;
+};
+window.renderDashboard=function(c){
+ const pending=patientRequests.filter(item=>item.status==='New'||item.status==='InProgress').length;
+ c.innerHTML=`<div class="stats"><div class="stat"><small>إجمالي الأطباء</small><b>${db.doctors.length}</b></div><div class="stat"><small>الحجوزات</small><b>${db.bookings.length}</b></div><div class="stat"><small>طلبات تحتاج متابعة</small><b>${pending}</b></div><div class="stat"><small>رسائل بانتظار الإرسال</small><b>${emailNotifications.filter(item=>item.status!=='Sent').length}</b></div></div><div class="panel"><div class="panelhead"><h3>آخر الطلبات</h3><button class="btn btn-light btn-small" onclick="adminTab('requests',document.querySelector('[data-tab=requests]'))">عرض الكل</button></div>${patientRequests.length?`<div class="tablewrap"><table><thead><tr><th>المرجع</th><th>المريض</th><th>النوع</th><th>الحالة</th></tr></thead><tbody>${patientRequests.slice(0,6).map(item=>`<tr><td>${esc(item.code)}</td><td>${esc(item.patientName)}</td><td>${esc(requestTypeLabel[item.type]||item.type)}</td><td>${esc(requestStatusLabel[item.status]||item.status)}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">لا توجد طلبات مرضى حتى الآن.</div>'}</div>`;
+};
+window.renderDoctors=function(c){
+ c.innerHTML=`<div class="panel"><div class="panelhead"><h3>إضافة طبيب</h3><span class="status pending">إدارة فقط</span></div><form id="doctorForm" onsubmit="addDoctor(event)"><div class="formgrid"><div class="adminfield"><label>اسم الطبيب *</label><input name="name" required placeholder="د. الاسم بالكامل"></div><div class="adminfield"><label>البريد الإلكتروني *</label><input name="email" type="email" required placeholder="doctor@hospital.com"></div><div class="adminfield"><label>التخصص *</label><select name="specialty" required>${db.specialties.map(item=>`<option>${esc(item.name)}</option>`).join('')}</select></div><div class="adminfield"><label>الفرع *</label><select name="branch" required>${db.branches.map(item=>`<option>${esc(item)}</option>`).join('')}</select></div><div class="adminfield"><label>المسمى الوظيفي</label><input name="title" placeholder="استشاري / أخصائي"></div><div class="adminfield"><label>رقم الهاتف (اختياري)</label><input name="phone" placeholder="01xxxxxxxxx"></div><div class="adminfield"><label>سعر الكشف (جنيه)</label><input name="fee" type="number" min="0" value="0"></div><div class="adminfield"><label>مدة الكشف (دقيقة)</label><select name="duration"><option>15</option><option selected>30</option><option>45</option><option>60</option></select></div><div class="adminfield"><label>بداية العمل</label><input name="start" type="time" value="09:00" required></div><div class="adminfield"><label>نهاية العمل</label><input name="end" type="time" value="14:00" required></div></div><div class="adminfield" style="margin-top:12px"><label>أيام العمل</label><div class="dayschecks">${['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'].map((day,index)=>`<label><input type="checkbox" name="days" value="${index}" ${index<5?'checked':''}> ${day}</label>`).join('')}</div></div><p class="hint">لن يظهر الطبيب للمريض إلا بعد حفظه كطبيب منشور وربط جدول عمله بفرع وتخصص نشطين.</p><button class="btn btn-primary btn-small" type="submit">＋ حفظ الطبيب</button></form></div><div class="panel"><div class="panelhead"><h3>قائمة الأطباء (${db.doctors.length})</h3></div>${db.doctors.length?`<div class="tablewrap"><table><thead><tr><th>الطبيب</th><th>التخصص</th><th>الفرع</th><th>البريد</th><th>الحالة</th><th>إجراء</th></tr></thead><tbody>${db.doctors.map(doctor=>`<tr><td>${esc(doctor.name)}</td><td>${esc(doctor.specialty)}</td><td>${esc(doctor.branch)}</td><td>${esc(doctor.email)}</td><td><span class="status ${doctor.active?'':'cancel'}">${doctor.active?'منشور':'متوقف'}</span></td><td><button class="btn btn-light btn-small" onclick="toggleDoctor('${doctor.id}')">${doctor.active?'إيقاف':'نشر'}</button> <button class="btn btn-danger btn-small" onclick="deleteDoctor('${doctor.id}')">حذف</button></td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">لم تتم إضافة أطباء بعد.</div>'}</div>`;
+};
+window.adminTab=function(tab,el){
+ document.querySelectorAll('.adminnav button').forEach(button=>button.classList.toggle('active',button.dataset.tab===tab));
+ const titles={dashboard:'نظرة عامة',doctors:'إدارة الأطباء',appointments:'إدارة الحجوزات',requests:'الاستشارات والاستفسارات',specialties:'التخصصات الطبية',branches:'الفروع',mail:'سجل الإشعارات'};
+ $('adminTitle').textContent=titles[tab]||'لوحة الإدارة';const content=$('adminContent');
+ if(tab==='dashboard')renderDashboard(content);if(tab==='doctors')renderDoctors(content);if(tab==='appointments')renderAppointments(content);if(tab==='requests')renderPatientRequests(content);if(tab==='specialties')renderSpecsAdmin(content);if(tab==='branches')renderBranches(content);if(tab==='mail')renderMail(content);
+};
+async function refreshServerBookings(){
+ const rows=await andalusiaApi('/bookings');
+ db.bookings=rows.map(mapApiBooking);
+ saveDB();
+}
+window.bookConfirm = async function(){
+ const d=db.doctors.find(x=>x.id===booking.doctorId);
+ if(!d){toast('الطبيب غير متاح');return}
+ if(!booking.date||!booking.time){toast('اختر اليوم والوقت المناسب');return}
+ try{
+  const rec=await andalusiaApi('/bookings',{method:'POST',body:JSON.stringify({
+   patientName:booking.name,phone:booking.phone,branch:booking.branch,specialty:booking.specialty,
+   doctorId:String(d.id),doctorName:d.name,date:booking.date,time:booking.time,fee:Number(d.fee||0),notes:booking.notes||''
+  })});
+  const b=mapApiBooking(rec); db.bookings.unshift(b); availabilityCache.delete(d.id+'|'+booking.date); saveDB();
+  $('bookActions').style.display='none';$('bookCounter').textContent='تم إرسال طلب الحجز';$('bookProgress').style.width='100%';
+  $('bookBody').innerHTML=`<div class="success"><div class="successicon">✓</div><h2 style="color:var(--navy)">تم تسجيل طلبك بنجاح</h2><p>شكرًا ${esc(b.patient)}. تم حفظ الحجز على خادم المستشفى.<br>الحالة: ${esc(b.status)}. احتفظ برقم الحجز.</p><div class="code">${esc(b.id)}</div><p>الطبيب: ${esc(b.doctor)}<br>الفرع: ${esc(b.branch)}<br>الموعد: ${esc(formatDate(b.date))} — ${esc(b.time)}</p><button class="btn btn-primary" onclick="closeBooking();openManage('${esc(b.id)}','${esc(b.phone)}')">متابعة الحجز</button></div>`;
+  renderAdminIfOpen();
+ }catch(err){
+  const message=err.message||'فشل تسجيل الحجز';
+  if(message.includes('تم حجزه بالفعل')){
+   availabilityCache.delete(d.id+'|'+booking.date);booking.step=4;booking.time='';booking.bookedTimes=null;renderBooking();
+   const requestId=++availabilityRequest;
+   getBookedTimes(d.id,booking.date).then(bookedTimes=>{
+    if(requestId===availabilityRequest&&booking.doctorId===d.id){booking.bookedTimes=bookedTimes;drawCalendar()}
+   }).catch(()=>{if(requestId===availabilityRequest&&booking.doctorId===d.id){booking.bookedTimes=[];drawCalendar()}});
+  }
+  toast(message);
+ }
+};
+window.lookupBooking = async function(){
+ const code=$('lookupCode').value.trim().toUpperCase(), phone=$('lookupPhone').value.trim();
+ if(!code||!phone){$('lookupResult').innerHTML='<div class="panel">أدخل رقم الحجز ورقم الهاتف.</div>';return}
+ try{
+  const b=mapApiBooking(await andalusiaApi('/bookings/lookup?code='+encodeURIComponent(code)+'&phone='+encodeURIComponent(phone)));
+  const canCancel=b.status!=='ملغي'&&b.status!=='مكتمل';
+  $('lookupResult').innerHTML=`<div class="panel"><div class="panelhead"><h3>تفاصيل الحجز</h3><span class="status">${esc(b.status)}</span></div><p>رقم الحجز: <b>${esc(b.id)}</b></p><p>المريض: ${esc(b.patient)}</p><p>الطبيب: ${esc(b.doctor)}</p><p>التخصص: ${esc(b.specialty)}</p><p>الفرع: ${esc(b.branch)}</p><p>الموعد: ${esc(formatDate(b.date))} — ${esc(b.time)}</p>${canCancel?`<button class="btn btn-danger btn-small" onclick="requestCancel('${esc(b.id)}','${esc(b.phone)}')">طلب إلغاء الحجز</button>`:''}</div>`;
+ }catch(err){$('lookupResult').innerHTML=`<div class="panel" style="color:var(--danger)">${esc(err.message||'لم نعثر على حجز مطابق')}</div>`}
+};
+window.requestCancel = async function(id,phone){
+ try{await andalusiaApi('/bookings/'+encodeURIComponent(id)+'/cancel',{method:'POST',body:JSON.stringify({phone})});toast('تم إرسال طلب الإلغاء');lookupBooking();if(andalusiaToken){await refreshServerBookings();renderAdminIfOpen()}}
+ catch(err){toast(err.message||'تعذر إرسال الطلب')}
+};
+window.submitAdminGate = async function(){
+ const email=$('adminEmail')?.value?.trim() || '';
+ const password=$('adminPassword').value;
+ try{
+  const result=await andalusiaApi('/auth/login',{method:'POST',body:JSON.stringify({email,password})});
+  andalusiaToken=result.token;sessionStorage.setItem('andalusia_admin_token',andalusiaToken);
+  closeAdminGate();await refreshServerBookings();openAdmin();toast('تم تسجيل الدخول بنجاح');
+ }catch(err){$('adminGateError').textContent=err.message||'بيانات الدخول غير صحيحة';$('adminPassword').value='';}
+};
+window.logoutAdmin = function(){andalusiaToken='';sessionStorage.removeItem('andalusia_admin_token');closeAdmin();toast('تم تسجيل الخروج من لوحة الإدارة')};
+window.setBookingStatus = async function(id,status){
+ const statusMap={'مؤكد':'Confirmed','ملغي':'Cancelled','مكتمل':'Completed','قيد المراجعة':'Pending','طلب إلغاء':'CancellationRequested'};
+ try{await andalusiaApi('/bookings/'+encodeURIComponent(id)+'/status',{method:'PATCH',body:JSON.stringify({status:statusMap[status]||status})});
+ availabilityCache.clear();await refreshServerBookings();renderAppointments($('adminContent'));toast('تم تحديث حالة الحجز')}
+ catch(err){toast(err.message||'تعذر تحديث الحالة')}
+};
+const originalOpenAdmin=window.openAdmin;
+window.openAdmin=async function(){
+ try { await Promise.all([refreshServerCatalogs(),refreshServerBookings(),refreshServerRequests(),refreshServerNotifications()]); }
+ catch(e) { toast('تعذر تحميل بيانات الخادم؛ تأكد من تشغيل الـ API'); return; }
+ originalOpenAdmin();
+};
+
+// All operational records are server/database-owned. localStorage is not used as a data store.
+window.saveDB = function() {};
+async function refreshServerCatalogs(){
+ const [specialties, branches, doctors] = await Promise.all([
+  andalusiaApi('/specialties'), andalusiaApi('/branches'), andalusiaApi('/doctors')
+ ]);
+ db.specialties = specialties.map(x=>({id:x.id,name:x.name,desc:x.desc||'',icon:x.icon||'✚'}));
+ db.branches = branches;
+ db.doctors = doctors.map(x=>({id:x.id,name:x.name,email:x.email||'',specialty:x.specialty,branch:x.branch,title:x.title||'',phone:x.phone||'',fee:Number(x.fee||0),duration:Number(x.duration||30),start:x.start||'09:00',end:x.end||'17:00',days:x.days||[],active:!!x.active}));
+ renderPublic();
+ populatePatientRequestOptions();
+}
+window.addDoctor = async function(e){
+ e.preventDefault(); const f=new FormData(e.target), days=f.getAll('days').map(Number);
+ if(!days.length){toast('حدد يوم عمل واحدًا على الأقل');return}
+ if(f.get('end')<=f.get('start')){toast('وقت نهاية العمل يجب أن يكون بعد البداية');return}
+ try{
+  await andalusiaApi('/admin/doctors',{method:'POST',body:JSON.stringify({name:String(f.get('name')).trim(),email:String(f.get('email')).trim(),specialty:f.get('specialty'),branch:f.get('branch'),title:f.get('title'),phone:f.get('phone'),fee:Number(f.get('fee')||0),duration:Number(f.get('duration')),start:f.get('start'),end:f.get('end'),days})});
+  await refreshServerCatalogs(); toast('تم حفظ الطبيب في قاعدة البيانات'); renderDoctors($('adminContent'));
+ }catch(err){toast(err.message||'تعذر حفظ الطبيب')}
+};
+window.toggleDoctor = async function(id){
+ const d=db.doctors.find(x=>x.id===id); if(!d)return;
+ try{await andalusiaApi('/admin/doctors/'+encodeURIComponent(id)+'/active',{method:'PATCH',body:JSON.stringify({active:!d.active})});await refreshServerCatalogs();renderDoctors($('adminContent'));toast('تم تحديث حالة الطبيب')}
+ catch(err){toast(err.message||'تعذر تحديث الطبيب')}
+};
+window.deleteDoctor = async function(id){
+ if(!confirm('هل تريد حذف الطبيب؟ إذا كان لديه حجوزات سابقة سيمنع النظام الحذف حفاظًا على السجلات.'))return;
+ try{await andalusiaApi('/admin/doctors/'+encodeURIComponent(id),{method:'DELETE'});await refreshServerCatalogs();renderDoctors($('adminContent'));toast('تم حذف الطبيب من قاعدة البيانات')}
+ catch(err){toast(err.message||'تعذر حذف الطبيب')}
+};
+window.addSpec = async function(e){
+ e.preventDefault();const f=new FormData(e.target);
+ try{await andalusiaApi('/admin/specialties',{method:'POST',body:JSON.stringify({name:String(f.get('name')).trim(),description:f.get('desc'),icon:f.get('icon')||'✚'})});await refreshServerCatalogs();renderSpecsAdmin($('adminContent'));toast('تم حفظ التخصص في قاعدة البيانات')}
+ catch(err){toast(err.message||'تعذر إضافة التخصص')}
+};
+window.deleteSpec = async function(i){
+ const item=db.specialties[i];if(!item)return;
+ try{await andalusiaApi('/admin/specialties/'+encodeURIComponent(item.name),{method:'DELETE'});await refreshServerCatalogs();renderSpecsAdmin($('adminContent'));toast('تم حذف التخصص')}
+ catch(err){toast(err.message||'تعذر حذف التخصص')}
+};
+window.addBranch = async function(e){
+ e.preventDefault();const name=String(new FormData(e.target).get('name')).trim();
+ try{await andalusiaApi('/admin/branches',{method:'POST',body:JSON.stringify({name})});await refreshServerCatalogs();renderBranches($('adminContent'));toast('تم حفظ الفرع في قاعدة البيانات')}
+ catch(err){toast(err.message||'تعذر إضافة الفرع')}
+};
+window.deleteBranch = async function(i){
+ const name=db.branches[i];if(!name)return;
+ try{await andalusiaApi('/admin/branches/'+encodeURIComponent(name),{method:'DELETE'});await refreshServerCatalogs();renderBranches($('adminContent'));toast('تم حذف الفرع')}
+ catch(err){toast(err.message||'تعذر حذف الفرع')}
+};
+// Initial data is loaded from the API; the demo seed is never treated as authoritative.
+refreshSiteInfo();
+refreshServerCatalogs().catch(()=>{db.specialties=[];db.branches=[];db.doctors=[];renderPublic();populatePatientRequestOptions();toast('الخادم غير متصل: شغّل الـ Backend قبل استخدام الحجز')});
+</script>
+
+</body></html>
