@@ -1,2 +1,2 @@
 // رابط النسخة التجريبية المؤقتة لخدمة الحجز والإدارة.
-window.ANDALUSIA_API = "https://style-important-designed-gbp.trycloudflare.com/api";
+window.ANDALUSIA_API = "https://hub-decided-navigator-morrison.trycloudflare.com/api";
