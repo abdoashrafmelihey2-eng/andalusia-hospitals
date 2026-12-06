@@ -7,4 +7,8 @@
     <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
   </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="github-render-deploy\**\*.cs" />
+    <Compile Remove="backend\**\*.cs" />
+  </ItemGroup>
 </Project>

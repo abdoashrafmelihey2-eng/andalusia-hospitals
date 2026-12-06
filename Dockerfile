@@ -8,7 +8,7 @@ RUN dotnet publish Andalusia.Api.csproj --configuration Release --no-restore --o
 FROM mcr.microsoft.com/dotnet/aspnet:8.0
 WORKDIR /app
 COPY --from=build /out/ ./
-COPY index.html config.js /frontend/
+COPY index.html config.js theme.css /frontend/
 ENV ASPNETCORE_URLS=http://+:8080
 EXPOSE 8080
 ENTRYPOINT ["dotnet", "Andalusia.Api.dll"]

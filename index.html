@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#102c45">
+<meta name="theme-color" content="#0b1f3a">
 <title>مستشفيات الأندلسية | تجربة حجز أسهل</title>
 <meta name="description" content="احجز موعدك في مستشفيات الأندلسية بسهولة، اختر الفرع والتخصص والطبيب والموعد المناسب.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -156,6 +156,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #58a98a;outline-offset:3p
 
 .emergency{background:#fff4f2;border-block:1px solid #ffd9d2}.emergency-card{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding:28px 32px;border:1px solid #ffd0c7;border-radius:22px;background:linear-gradient(135deg,#fff,#fff7f4)}.emergency-icon{width:58px;height:58px;display:grid;place-items:center;border-radius:18px;background:#ffe2dd;color:#bf463a;font-size:27px}.emergency-copy h2{margin:0 0 5px;color:#8d332d;font-size:22px}.emergency-copy p{margin:0;color:#7d6764;font-size:12px;line-height:1.9}.emergency .btn{background:#bf463a;color:#fff;white-space:nowrap}.request-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px;align-items:start}.request-aside{padding:27px;border-radius:20px;background:linear-gradient(145deg,#102c45,#176d86);color:white}.request-aside h2{font-size:25px;margin:8px 0}.request-aside p{font-size:12px;line-height:2;color:#c7dfe6}.request-points{display:grid;gap:11px;margin-top:22px}.request-points span{font-size:11px;display:flex;gap:8px;align-items:center}.request-points i{font-style:normal;width:22px;height:22px;border-radius:50%;background:#ffffff1c;display:grid;place-items:center}.request-form{border:1px solid var(--line);padding:25px;border-radius:20px;background:#fff}.request-form h3{margin:0 0 7px;color:var(--navy);font-size:19px}.request-form textarea{resize:vertical;min-height:120px}.request-form .btn{width:100%;margin-top:8px}.request-note{font-size:10px;color:var(--muted);line-height:1.9;margin:10px 0 0}@media(max-width:900px){.emergency-card{grid-template-columns:auto 1fr}.emergency-card .btn{grid-column:1/-1}.request-layout{grid-template-columns:1fr}}@media(max-width:620px){.emergency-card{padding:20px;gap:13px}.emergency-copy h2{font-size:18px}.emergency-copy p{font-size:11px}.emergency-card .btn{min-height:48px}.request-aside,.request-form{padding:19px}.request-aside h2{font-size:22px}}
 </style>
+<link href="./theme.css?v=20261206a" rel="stylesheet">
 </head>
 <body>
 <div class="topline"><div class="container inner"><span>✦ رعاية طبية بمعايير تثق بها</span><span>☎ الخط الساخن: 16781</span><span>◷ نضع راحتك وصحتك أولويتنا</span></div></div>
@@ -192,6 +193,11 @@ button:focus-visible,a:focus-visible{outline:3px solid #58a98a;outline-offset:3p
 </main>
 <footer class="footer"><div class="container"><div class="footergrid"><div><div class="brand"><span class="brandmark">✚</span><span class="brandname" style="color:white">مستشفيات الأندلسية<small style="color:#a9c1ca">رعاية تثق بها • حياة أفضل</small></span></div><p>رعاية صحية تضع الإنسان أولًا، وتجربة طبية أكثر سهولة واهتمامًا.</p></div><div><h4>روابط سريعة</h4><p><a href="#about">عن المستشفى</a><br><a href="#specialties">التخصصات</a><br><a href="#doctors">الأطباء</a></p></div><div><h4>خدمات المرضى</h4><p><a href="#" onclick="openBooking();return false">حجز موعد</a><br><a href="#" onclick="openManage();return false">إدارة حجزي</a><br><a href="#faq">الأسئلة الشائعة</a></p></div><div><h4>تواصل معنا</h4><p>الخط الساخن: 16781<br>خدمة العملاء<br>خدمة الطوارئ: يُرجى الاتصال بالطوارئ المحلية</p></div></div><div class="footerbottom"><span>© 2026 مستشفيات الأندلسية — نموذج تصميم تجريبي</span><span>البيانات التعريفية والصور وأرقام التواصل قابلة للمراجعة قبل النشر الرسمي</span></div></div></footer>
 
+<aside class="emergency-fab" aria-label="وصول سريع للطوارئ">
+  <a class="fab-call" id="emergencyFabCall" href="tel:16781" aria-label="الاتصال بطوارئ مستشفيات الأندلسية">✚ <span>طوارئ 16781</span></a>
+  <a class="fab-map" id="emergencyFabMap" href="https://www.google.com/maps/search/?api=1&amp;query=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer">⌖ <span>موقع الطوارئ</span></a>
+</aside>
+
 <!-- Patient booking -->
 <div class="overlay" id="bookingOverlay" onclick="if(event.target===this)closeBooking()"><div class="modal bookingmodal">
 <aside class="bookside"><div class="sidelogo">✚ مستشفيات الأندلسية<small>رحلتك نحو رعاية أفضل</small></div><h2>احجز موعدك<br>بكل سهولة</h2><p>أكمل خطوات بسيطة لنساعدك في الوصول إلى الطبيب المناسب.</p><div class="steps" id="bookSteps"><div class="step active"><i class="stepnum">1</i><span>الفرع</span></div><div class="step"><i class="stepnum">2</i><span>التخصص</span></div><div class="step"><i class="stepnum">3</i><span>الطبيب</span></div><div class="step"><i class="stepnum">4</i><span>الموعد</span></div><div class="step"><i class="stepnum">5</i><span>التأكيد</span></div></div></aside>
@@ -212,7 +218,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #58a98a;outline-offset:3p
 <button data-tab="branches" onclick="adminTab('branches',this)">⌖ الفروع</button>
   <button data-tab="mail" onclick="adminTab('mail',this)">✉ سجل الإشعارات</button>
 </div><div class="adminfoot">نسخة استعراضية محلية<br>لا تستخدم بيانات مرضى حقيقية.<br><button class="btn btn-ghost btn-small" onclick="closeAdmin()" style="margin-top:8px">إغلاق البوابة</button></div></aside>
-<section class="adminmain"><div class="admintop"><div><h2 id="adminTitle">نظرة عامة</h2><p>إدارة الأطباء والمواعيد والخدمات الطبية</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-light btn-small" onclick="exportBookings()">↓ تصدير الحجوزات CSV</button><button class="btn btn-danger btn-small" onclick="logoutAdmin()">تسجيل الخروج</button></div></div><div class="admincontent" id="adminContent"></div></section>
+<section class="adminmain"><div class="admintop"><div><h2 id="adminTitle">نظرة عامة</h2><p>إدارة الأطباء والمواعيد والخدمات الطبية</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-light btn-small" type="button" onclick="exportBookingsExcel()">↓ تصدير Excel</button><button class="btn btn-light btn-small" type="button" onclick="printBookingsPdf()">▣ تصدير PDF</button><button class="btn btn-danger btn-small" type="button" onclick="logoutAdmin()">تسجيل الخروج</button></div></div><div class="admincontent" id="adminContent"></div></section>
 </div></div>
 
 <div class="overlay" id="adminGateOverlay" onclick="if(event.target===this)closeAdminGate()">
@@ -573,6 +579,108 @@ window.deleteBranch = async function(i){
 // Initial data is loaded from the API; the demo seed is never treated as authoritative.
 refreshSiteInfo();
 refreshServerCatalogs().catch(()=>{db.specialties=[];db.branches=[];db.doctors=[];renderPublic();populatePatientRequestOptions();toast('الخادم غير متصل: شغّل الـ Backend قبل استخدام الحجز')});
+</script>
+
+<script>
+/* Patient confirmations, exports, and resilient emergency controls. */
+const renderBookingBase = window.renderBooking;
+window.renderBooking = function () {
+  renderBookingBase();
+  if (booking.step !== 'profile') return;
+  const phoneField = $('pPhone')?.closest('.field');
+  if (!phoneField || $('pEmail')) return;
+  phoneField.insertAdjacentHTML('afterend', `<div class="field"><label for="pEmail">البريد الإلكتروني <span class="optional-label">(اختياري لتأكيد الحجز)</span></label><input id="pEmail" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" value="${esc(booking.email || '')}"><small class="field-note">يرسل تأكيد الحجز للبريد بعد إعداد خدمة البريد الخاصة بالمستشفى.</small></div>`);
+};
+
+const bookNextBase = window.bookNext;
+window.bookNext = function () {
+  if (booking.step === 'profile') {
+    const email = String($('pEmail')?.value || '').trim();
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { toast('اكتب بريدًا إلكترونيًا صحيحًا أو اتركه فارغًا'); return; }
+    booking.email = email;
+  }
+  return bookNextBase();
+};
+
+function confirmationMessage(item) {
+  return `مستشفيات الأندلسية\nتأكيد طلب الحجز ${item.id}\nالطبيب: ${item.doctor}\nالفرع: ${item.branch}\nالموعد: ${formatDate(item.date)} — ${item.time}\nالحالة: ${item.status}`;
+}
+function egyptWhatsAppNumber(phone) {
+  const digits = String(phone || '').replace(/\D/g, '');
+  return digits.startsWith('0') ? '20' + digits.slice(1) : digits.replace(/^00/, '');
+}
+function confirmationActions(item) {
+  const message = encodeURIComponent(confirmationMessage(item));
+  const whatsapp = `https://wa.me/${egyptWhatsAppNumber(item.phone)}?text=${message}`;
+  const sms = `sms:${String(item.phone || '').replace(/\s/g, '')}?body=${message}`;
+  const emailState = booking.email
+    ? `سيصل تأكيد البريد إلى <b>${esc(booking.email)}</b> عند إعداد SMTP.`
+    : 'أضف بريدك في أول خطوة لتفعيل تأكيد البريد الإلكتروني.';
+  return `<section class="confirmation-card"><h3>تأكيدات الحجز</h3><p>${emailState}</p><p>تم إنشاء إشعاري WhatsApp وSMS في طابور الإرسال. تظهر حالتهما في لوحة الإدارة بعد إعداد مزوّد الرسائل.</p><div class="confirmation-actions"><a class="btn btn-light btn-small" href="${whatsapp}" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn btn-light btn-small" href="${sms}">SMS</a></div></section>`;
+}
+
+window.bookConfirm = async function () {
+  const doctor = db.doctors.find(x => x.id === booking.doctorId);
+  if (!doctor) { toast('الطبيب غير متاح'); return; }
+  if (!booking.date || !booking.time) { toast('اختر اليوم والوقت المناسب'); return; }
+  try {
+    const response = await andalusiaApi('/bookings', { method: 'POST', body: JSON.stringify({
+      patientName: booking.name, phone: booking.phone, email: booking.email || null,
+      branch: booking.branch, specialty: booking.specialty, doctorId: String(doctor.id),
+      doctorName: doctor.name, date: booking.date, time: booking.time,
+      fee: Number(doctor.fee || 0), notes: booking.notes || ''
+    }) });
+    const item = mapApiBooking(response);
+    db.bookings.unshift(item); availabilityCache.delete(doctor.id + '|' + booking.date); saveDB();
+    $('bookActions').style.display = 'none'; $('bookCounter').textContent = 'تم إرسال طلب الحجز'; $('bookProgress').style.width = '100%';
+    $('bookBody').innerHTML = `<div class="success"><div class="successicon">✓</div><h2>تم تسجيل طلبك بنجاح</h2><p>شكرًا ${esc(item.patient)}. تم حفظ الحجز على خادم المستشفى.<br>الحالة: ${esc(item.status)}. احتفظ برقم الحجز.</p><div class="code">${esc(item.id)}</div><p>الطبيب: ${esc(item.doctor)}<br>الفرع: ${esc(item.branch)}<br>الموعد: ${esc(formatDate(item.date))} — ${esc(item.time)}</p>${confirmationActions(item)}<button class="btn btn-primary" onclick="closeBooking();openManage('${esc(item.id)}','${esc(item.phone)}')">متابعة الحجز</button></div>`;
+    renderAdminIfOpen();
+  } catch (error) {
+    const message = error.message || 'فشل تسجيل الحجز';
+    if (message.includes('تم حجزه بالفعل')) { availabilityCache.delete(doctor.id + '|' + booking.date); booking.step = 4; booking.time = ''; booking.bookedTimes = null; renderBooking(); }
+    toast(message);
+  }
+};
+
+const refreshSiteInfoBase = window.refreshSiteInfo;
+window.refreshSiteInfo = async function () {
+  await refreshSiteInfoBase();
+  const mainCall = $('emergencyCall'), fabCall = $('emergencyFabCall');
+  if (mainCall && fabCall) { fabCall.href = mainCall.href; fabCall.innerHTML = `✚ <span>طوارئ ${esc(mainCall.href.replace('tel:', ''))}</span>`; }
+};
+refreshSiteInfo();
+
+function downloadBlob(blob, filename) {
+  const link = document.createElement('a'); link.href = URL.createObjectURL(blob); link.download = filename;
+  document.body.appendChild(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
+function xmlEscape(value) { return String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[char]); }
+window.exportBookingsExcel = function () {
+  if (!db.bookings.length) { toast('لا توجد حجوزات لتصديرها'); return; }
+  const headers = ['رقم الحجز', 'المريض', 'الهاتف', 'التخصص', 'الطبيب', 'الفرع', 'التاريخ', 'الوقت', 'الحالة', 'ملاحظات'];
+  const rows = db.bookings.map(item => [item.id, item.patient, item.phone, item.specialty, item.doctor, item.branch, item.date, item.time, item.status, item.notes || '']);
+  const rowXml = row => `<Row>${row.map(cell => `<Cell><Data ss:Type="String">${xmlEscape(cell)}</Data></Cell>`).join('')}</Row>`;
+  const workbook = `<?xml version="1.0" encoding="UTF-8"?><Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"><Worksheet ss:Name="الحجوزات"><Table>${rowXml(headers)}${rows.map(rowXml).join('')}</Table></Worksheet></Workbook>`;
+  downloadBlob(new Blob(['\uFEFF', workbook], { type: 'application/vnd.ms-excel;charset=utf-8' }), `andalusia-bookings-${ymd(new Date())}.xls`);
+  toast('تم تجهيز ملف Excel للحجوزات');
+};
+window.printBookingsPdf = function () {
+  if (!db.bookings.length) { toast('لا توجد حجوزات لتصديرها'); return; }
+  const rows = db.bookings.map(item => `<tr><td>${esc(item.id)}</td><td>${esc(item.patient)}<br><small>${esc(item.phone)}</small></td><td>${esc(item.doctor)}<br><small>${esc(item.specialty)}</small></td><td>${esc(item.branch)}</td><td>${esc(item.date)}<br>${esc(item.time)}</td><td>${esc(item.status)}</td></tr>`).join('');
+  const report = window.open('', '_blank');
+  if (!report) { toast('اسمح بالنافذة المنبثقة لإنشاء ملف PDF'); return; }
+  report.document.write(`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>تقرير حجوزات الأندلسية</title><style>body{font-family:Arial,sans-serif;color:#0b1f3a;padding:28px}h1{margin:0 0 6px;color:#0b1f3a}p{color:#4f6476}table{width:100%;border-collapse:collapse;margin-top:24px}th,td{border:1px solid #cbd9e0;padding:9px;text-align:right;font-size:12px}th{background:#e8f5ef;color:#0b1f3a}small{color:#4f6476}@media print{body{padding:0}}</style></head><body><h1>مستشفيات الأندلسية — تقرير الحجوزات</h1><p>تاريخ التصدير: ${esc(new Date().toLocaleString('ar-EG'))}</p><table><thead><tr><th>رقم الحجز</th><th>المريض</th><th>الطبيب / التخصص</th><th>الفرع</th><th>الموعد</th><th>الحالة</th></tr></thead><tbody>${rows}</tbody></table><script>window.onload=()=>window.print()<\/script></body></html>`);
+  report.document.close();
+};
+
+window.renderAppointments = function (container) {
+  const rows = db.bookings;
+  container.innerHTML = `<div class="panel"><div class="panelhead appointments-head"><h3>كل الحجوزات (${rows.length})</h3><div class="report-actions"><button class="btn btn-light btn-small" onclick="exportBookingsExcel()">↓ Excel</button><button class="btn btn-light btn-small" onclick="printBookingsPdf()">▣ PDF</button><select id="bookingFilter" onchange="filterBookings()"><option value="">كل الحالات</option><option>قيد المراجعة</option><option>مؤكد</option><option>طلب إلغاء</option><option>ملغي</option></select></div></div><div id="bookingTable">${rows.length ? bookingAdminRows(rows) : '<div class="empty">لا توجد حجوزات بعد.</div>'}</div></div>`;
+};
+
+window.renderMail = function (container) {
+  container.innerHTML = `<div class="panel"><div class="panelhead"><h3>سجل الإشعارات (${emailNotifications.length})</h3><span class="status pending">يرسل في الخلفية</span></div><p class="hint">كل حجز ينشئ تنبيهات للإدارة ورسائل تأكيد للمريض عبر البريد وSMS وWhatsApp. أدخل بيانات SMTP وTwilio في إعدادات الخادم لتبدأ الإرسالات الفعلية.</p>${emailNotifications.length ? `<div class="tablewrap"><table><thead><tr><th>المرجع</th><th>القناة</th><th>المستلم</th><th>العنوان</th><th>الحالة</th><th>المحاولات</th></tr></thead><tbody>${emailNotifications.map(item => `<tr><td>${esc(item.referenceCode)}</td><td>${esc(item.channel || 'Email')}</td><td>${esc(item.recipient || 'إدارة المستشفى')}</td><td>${esc(item.subject)}</td><td><span class="status ${item.status === 'Sent' ? '' : item.status === 'Failed' ? 'cancel' : 'pending'}">${esc(notificationStatusLabel[item.status] || item.status)}</span></td><td>${esc(item.attempts)}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">لا توجد رسائل في الطابور بعد.</div>'}</div>`;
+};
 </script>
 
 </body></html>

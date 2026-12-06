@@ -96,6 +96,20 @@ using (var scope = app.Services.CreateScope())
     {
         await db.Database.ExecuteSqlRawAsync("PRAGMA journal_mode=WAL;");
         await db.Database.ExecuteSqlRawAsync("PRAGMA busy_timeout=15000;");
+        // Lightweight development upgrade for databases created before patient
+        // confirmations were introduced. Production PostgreSQL deployments
+        // should apply the matching EF migration as part of their release.
+        await AddSqliteColumnIfMissingAsync(db, "Bookings", "Email", "TEXT NULL");
+        await AddSqliteColumnIfMissingAsync(db, "EmailNotifications", "Channel", "TEXT NOT NULL DEFAULT 'Email'");
+        await AddSqliteColumnIfMissingAsync(db, "EmailNotifications", "Recipient", "TEXT NULL");
+    }
+    else if (db.Database.IsNpgsql())
+    {
+        // Keeps an existing PostgreSQL deployment compatible with the new
+        // confirmation channels until formal EF migrations are introduced.
+        await db.Database.ExecuteSqlRawAsync("ALTER TABLE \"Bookings\" ADD COLUMN IF NOT EXISTS \"Email\" text NULL;");
+        await db.Database.ExecuteSqlRawAsync("ALTER TABLE \"EmailNotifications\" ADD COLUMN IF NOT EXISTS \"Channel\" text NOT NULL DEFAULT 'Email';");
+        await db.Database.ExecuteSqlRawAsync("ALTER TABLE \"EmailNotifications\" ADD COLUMN IF NOT EXISTS \"Recipient\" text NULL;");
     }
     if (!await db.Specialties.AnyAsync())
     {
@@ -184,6 +198,7 @@ app.MapPost("/api/bookings", async (CreateBookingDto dto, HospitalDb db) =>
 {
     if (string.IsNullOrWhiteSpace(dto.PatientName) || dto.PatientName.Trim().Length is < 3 or > 120 ||
         string.IsNullOrWhiteSpace(dto.Phone) || !Regex.IsMatch(dto.Phone.Trim(), @"^01[0125][0-9]{8}$") ||
+        (!string.IsNullOrWhiteSpace(dto.Email) && (!Regex.IsMatch(dto.Email.Trim(), @"^[^\s@]+@[^\s@]+\.[^\s@]+$") || dto.Email.Trim().Length > 160)) ||
         string.IsNullOrWhiteSpace(dto.DoctorId) || dto.DoctorId.Length > 64 || dto.Notes?.Length > 500 ||
         !DateOnly.TryParseExact(dto.Date, "yyyy-MM-dd", out var date) || !TimeOnly.TryParseExact(dto.Time, "HH:mm", out var time))
         return Results.BadRequest(new { message = "يرجى مراجعة الاسم والهاتف والطبيب والتاريخ والوقت" });
@@ -203,9 +218,15 @@ app.MapPost("/api/bookings", async (CreateBookingDto dto, HospitalDb db) =>
     if (!branch || !specialty) return Results.BadRequest(new { message = "بيانات الطبيب غير مكتملة" });
     var code = "AND-" + Convert.ToHexString(RandomNumberGenerator.GetBytes(8));
     var slotKey = $"{doctor.Id}|{date:yyyy-MM-dd}|{time:HH:mm}";
-    var item = new Booking { Code = code, SlotKey = slotKey, PatientName = dto.PatientName.Trim(), Phone = dto.Phone.Trim(), Branch = doctor.Branch, Specialty = doctor.Specialty, DoctorId = doctor.Id, DoctorName = doctor.Name, Date = date, Time = time.ToString("HH:mm"), Fee = doctor.Fee, Notes = dto.Notes?.Trim(), Status = "Pending", CreatedAt = DateTime.UtcNow };
+    var item = new Booking { Code = code, SlotKey = slotKey, PatientName = dto.PatientName.Trim(), Phone = dto.Phone.Trim(), Email = string.IsNullOrWhiteSpace(dto.Email) ? null : dto.Email.Trim().ToLowerInvariant(), Branch = doctor.Branch, Specialty = doctor.Specialty, DoctorId = doctor.Id, DoctorName = doctor.Name, Date = date, Time = time.ToString("HH:mm"), Fee = doctor.Fee, Notes = dto.Notes?.Trim(), Status = "Pending", CreatedAt = DateTime.UtcNow };
     db.Bookings.Add(item);
-    db.EmailNotifications.Add(CreateNotification("Booking", code, "طلب حجز جديد", $"رقم الحجز: {code}\nالمريض: {item.PatientName}\nالهاتف: {item.Phone}\nالطبيب: {item.DoctorName}\nالفرع: {item.Branch}\nالموعد: {item.Date:yyyy-MM-dd} {item.Time}\nملاحظات: {item.Notes ?? "—"}"));
+    var appointmentDetails = $"رقم الحجز: {code}\nالمريض: {item.PatientName}\nالهاتف: {item.Phone}\nالطبيب: {item.DoctorName}\nالفرع: {item.Branch}\nالموعد: {item.Date:yyyy-MM-dd} {item.Time}\nملاحظات: {item.Notes ?? "—"}";
+    db.EmailNotifications.Add(CreateNotification("Booking", code, "طلب حجز جديد", appointmentDetails));
+    var confirmation = $"مرحبًا {item.PatientName}، تم استلام طلب حجزك في مستشفيات الأندلسية.\n{appointmentDetails}\nالحالة: قيد المراجعة.";
+    if (!string.IsNullOrWhiteSpace(item.Email))
+        db.EmailNotifications.Add(CreateNotification("PatientBookingConfirmation", code, "تأكيد استلام طلب الحجز", confirmation, "Email", item.Email));
+    db.EmailNotifications.Add(CreateNotification("PatientBookingConfirmation", code, "تأكيد طلب الحجز", confirmation, "SMS", item.Phone));
+    db.EmailNotifications.Add(CreateNotification("PatientBookingConfirmation", code, "تأكيد طلب الحجز", confirmation, "WhatsApp", item.Phone));
     try { await db.SaveChangesAsync(); }
     catch (DbUpdateException)
     {
@@ -369,13 +390,31 @@ app.MapDelete("/api/admin/branches/{name}", async (string name, HospitalDb db) =
 
 app.Run();
 
-static EmailNotification CreateNotification(string type, string referenceCode, string subject, string body) => new() { Type = type, ReferenceCode = referenceCode, Subject = subject, Body = body, Status = "Queued", NextAttemptAt = DateTime.UtcNow, CreatedAt = DateTime.UtcNow };
+static EmailNotification CreateNotification(string type, string referenceCode, string subject, string body, string channel = "Email", string? recipient = null) => new() { Type = type, ReferenceCode = referenceCode, Subject = subject, Body = body, Channel = channel, Recipient = recipient, Status = "Queued", NextAttemptAt = DateTime.UtcNow, CreatedAt = DateTime.UtcNow };
+static async Task AddSqliteColumnIfMissingAsync(HospitalDb db, string table, string column, string definition)
+{
+    var connection = db.Database.GetDbConnection();
+    var shouldClose = connection.State != System.Data.ConnectionState.Open;
+    if (shouldClose) await connection.OpenAsync();
+    try
+    {
+        using var check = connection.CreateCommand();
+        check.CommandText = $"SELECT 1 FROM pragma_table_info('{table}') WHERE name = '{column}' LIMIT 1;";
+        if (await check.ExecuteScalarAsync() is null)
+        {
+            using var alter = connection.CreateCommand();
+            alter.CommandText = $"ALTER TABLE \"{table}\" ADD COLUMN \"{column}\" {definition};";
+            await alter.ExecuteNonQueryAsync();
+        }
+    }
+    finally { if (shouldClose) await connection.CloseAsync(); }
+}
 static object BookingView(Booking b) => new { b.Code, b.PatientName, b.Phone, b.Branch, b.Specialty, b.DoctorId, b.DoctorName, Date = b.Date.ToString("yyyy-MM-dd"), b.Time, b.Fee, b.Status, b.Notes, b.CreatedAt };
 static object DoctorView(Doctor d) => new { d.Id, d.Name, d.Email, d.Specialty, d.Branch, d.Title, d.Phone, d.Fee, d.Duration, d.Start, d.End, Days = d.Days.Split(',', StringSplitOptions.RemoveEmptyEntries).Select(int.Parse).ToArray(), d.Active };
 static object PatientRequestView(PatientRequest request) => new { request.Code, request.Type, request.PatientName, request.Phone, request.Email, request.Branch, request.Specialty, request.Subject, request.Message, request.Status, request.CreatedAt };
-static object NotificationView(EmailNotification notification) => new { notification.ReferenceCode, notification.Type, notification.Subject, notification.Status, notification.Attempts, notification.LastError, notification.CreatedAt, notification.SentAt };
+static object NotificationView(EmailNotification notification) => new { notification.ReferenceCode, notification.Type, notification.Subject, notification.Channel, notification.Recipient, notification.Status, notification.Attempts, notification.LastError, notification.CreatedAt, notification.SentAt };
 record LoginDto(string? Email, string? Password);
-record CreateBookingDto(string PatientName, string Phone, string Branch, string Specialty, string DoctorId, string DoctorName, string Date, string Time, decimal Fee, string? Notes);
+record CreateBookingDto(string PatientName, string Phone, string Branch, string Specialty, string DoctorId, string DoctorName, string Date, string Time, decimal Fee, string? Notes, string? Email = null);
 record StatusDto(string Status);
 record CancelDto(string Phone);
 record CreatePatientRequestDto(string? Type, string? PatientName, string? Phone, string? Email, string? Branch, string? Specialty, string? Subject, string? Message);
@@ -407,9 +446,9 @@ class HospitalDb(DbContextOptions<HospitalDb> options) : DbContext(options)
     }
 }
 class User { public int Id { get; set; } public string Email { get; set; } = ""; public string FullName { get; set; } = ""; public string PasswordHash { get; set; } = ""; public string Role { get; set; } = "Admin"; public bool Active { get; set; } = true; }
-class Booking { public int Id { get; set; } public string Code { get; set; } = ""; public string? SlotKey { get; set; } public string PatientName { get; set; } = ""; public string Phone { get; set; } = ""; public string Branch { get; set; } = ""; public string Specialty { get; set; } = ""; public string DoctorId { get; set; } = ""; public string DoctorName { get; set; } = ""; public DateOnly Date { get; set; } public string Time { get; set; } = ""; public decimal Fee { get; set; } public string Status { get; set; } = "Pending"; public string? Notes { get; set; } public DateTime CreatedAt { get; set; } }
+class Booking { public int Id { get; set; } public string Code { get; set; } = ""; public string? SlotKey { get; set; } public string PatientName { get; set; } = ""; public string Phone { get; set; } = ""; public string? Email { get; set; } public string Branch { get; set; } = ""; public string Specialty { get; set; } = ""; public string DoctorId { get; set; } = ""; public string DoctorName { get; set; } = ""; public DateOnly Date { get; set; } public string Time { get; set; } = ""; public decimal Fee { get; set; } public string Status { get; set; } = "Pending"; public string? Notes { get; set; } public DateTime CreatedAt { get; set; } }
 class Doctor { public string Id { get; set; } = ""; public string Name { get; set; } = ""; public string Email { get; set; } = ""; public string Specialty { get; set; } = ""; public string Branch { get; set; } = ""; public string Title { get; set; } = ""; public string Phone { get; set; } = ""; public decimal Fee { get; set; } public int Duration { get; set; } = 30; public string Start { get; set; } = "09:00"; public string End { get; set; } = "17:00"; public string Days { get; set; } = "0,1,2,3,4"; public bool Active { get; set; } = true; }
 class Specialty { public int Id { get; set; } public string Name { get; set; } = ""; public string Description { get; set; } = ""; public string Icon { get; set; } = "✚"; public bool Active { get; set; } = true; }
 class Branch { public int Id { get; set; } public string Name { get; set; } = ""; public bool Active { get; set; } = true; }
 class PatientRequest { public int Id { get; set; } public string Code { get; set; } = ""; public string Type { get; set; } = "Inquiry"; public string PatientName { get; set; } = ""; public string Phone { get; set; } = ""; public string? Email { get; set; } public string? Branch { get; set; } public string? Specialty { get; set; } public string? Subject { get; set; } public string Message { get; set; } = ""; public string Status { get; set; } = "New"; public DateTime CreatedAt { get; set; } }
-class EmailNotification { public int Id { get; set; } public string Type { get; set; } = ""; public string ReferenceCode { get; set; } = ""; public string Subject { get; set; } = ""; public string Body { get; set; } = ""; public string Status { get; set; } = "Queued"; public int Attempts { get; set; } public string? LastError { get; set; } public DateTime NextAttemptAt { get; set; } public DateTime CreatedAt { get; set; } public DateTime? SentAt { get; set; } }
+class EmailNotification { public int Id { get; set; } public string Type { get; set; } = ""; public string ReferenceCode { get; set; } = ""; public string Subject { get; set; } = ""; public string Body { get; set; } = ""; public string Channel { get; set; } = "Email"; public string? Recipient { get; set; } public string Status { get; set; } = "Queued"; public int Attempts { get; set; } public string? LastError { get; set; } public DateTime NextAttemptAt { get; set; } public DateTime CreatedAt { get; set; } public DateTime? SentAt { get; set; } }
